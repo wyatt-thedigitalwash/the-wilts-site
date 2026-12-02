@@ -1,3 +1,5 @@
+import { WHITE_CARD } from "@/components/card";
+import CardSprays from "@/components/CardSprays";
 import Section from "@/components/Section";
 import { FAQS } from "@/lib/constants";
 
@@ -19,11 +21,15 @@ export default function Faq() {
           </h2>
         </header>
 
-        <dl className="mt-16 sm:mt-20">
+        {/* The questions sit on a white card, with the same sprays as the
+            RSVP card. */}
+        <div className={`relative mt-14 px-6 py-12 sm:mt-16 sm:px-14 sm:py-16 ${WHITE_CARD}`}>
+          <CardSprays tl="rose-spray" br="rose-bloom" />
+          <dl>
           {FAQS.map((faq) => (
             <div
               key={faq.question}
-              className="border-t border-current/15 py-10 first:border-t-0 first:pt-0"
+              className="border-t border-current/15 py-9 first:border-t-0 first:pt-0 last:pb-0 sm:py-10"
             >
               <dt className="font-display text-sm font-light uppercase tracking-[0.2em]">
                 {faq.question}
@@ -33,7 +39,8 @@ export default function Faq() {
               </dd>
             </div>
           ))}
-        </dl>
+          </dl>
+        </div>
       </div>
     </Section>
   );

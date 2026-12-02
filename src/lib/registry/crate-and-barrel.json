@@ -1,0 +1,1196 @@
+{
+  "store": "crate-and-barrel",
+  "registryUrl": "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+  "registryName": "Olivia Wellman & Tucker Wilt",
+  "capturedAt": "2026-11-28",
+  "source": "Registry screenshots (2026-11-28) for list, prices and quantities. Product copy, details, dimensions, ratings and image names from archived C&B product pages (Wayback Machine, 2025-09 to 2026-10). Images downloaded from C&B's public image server (cb.scene7.com) at 1000px.",
+  "funds": [
+    {
+      "id": "cb-gift-card",
+      "store": "crate-and-barrel",
+      "type": "fund",
+      "name": "Crate & Barrel Gift Card",
+      "goal": null,
+      "registryUrl": "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+      "image": null,
+      "note": "Gift card or eGift card in any amount, usable at Crate & Barrel and CB2."
+    }
+  ],
+  "items": [
+    {
+      "id": "tondo-napkin-ring",
+      "store": "crate-and-barrel",
+      "sku": "404129",
+      "name": "Tondo Acacia Wood Napkin Ring",
+      "price": 6.95,
+      "regularPrice": null,
+      "priceLabel": null,
+      "quantityRequested": 8,
+      "quantityPurchased": 0,
+      "stock": "In stock. Ready to ship.",
+      "productUrl": "https://www.crateandbarrel.com/tondo-acacia-wood-napkin-ring/s404129",
+      "registryUrl": "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+      "image": "/images/registry/crate-and-barrel/tondo-napkin-ring.jpg",
+      "blurb": "A hand-carved acacia wood napkin ring that adds warm, natural texture to a dinner table.",
+      "specs": {
+        "Dimensions": "2\" dia. x 1.6\"H",
+        "Material": "Acacia wood, handcarved",
+        "Care": "Hand wash only"
+      },
+      "matchConfidence": "high",
+      "note": "Specs quoted from the Philippines C&B listing of the same item.",
+      "gallery": [
+        "https://cb.scene7.com/is/image/Crate/TondoAcaciaWoodNpknRingSSF23",
+        "https://cb.scene7.com/is/image/Crate/CB_F23_SC_45_106_Hor_003_V2",
+        "https://cb.scene7.com/is/image/Crate/CB_F23_SC_45_106_Vert_001_V1",
+        "https://cb.scene7.com/is/image/Crate/TondoAcaciaWoodNpknRingROF23"
+      ],
+      "description": "Our simply designed Tondo napkin ring puts the beauty of natural acacia in plain sight. Handcarved into a gently tapered cylinder, each ring exhibits its own unique grain pattern as it encircles napkins. For a beautifully coordinated table, pair the wood napkin ring with the other acacia pieces in our Tondo serving collection.",
+      "details": [
+        "Acacia wood",
+        "Handcarved",
+        "Wipe clean with soft, damp cloth",
+        "Do not soak in water",
+        "Made in The Philippines"
+      ],
+      "dimensions": {
+        "Overall Dimensions": "2\" dia. x 1.6\"H"
+      },
+      "rating": 4.5,
+      "reviewCount": 13,
+      "salePriceSeen": {
+        "price": 2.99,
+        "label": "Clearance",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "oxo-salad-dressing-mixer",
+      "store": "crate-and-barrel",
+      "sku": "207560",
+      "name": "OXO Twist & Pour Salad Dressing Mixer",
+      "price": 24.95,
+      "regularPrice": null,
+      "priceLabel": null,
+      "quantityRequested": 1,
+      "quantityPurchased": 0,
+      "stock": "In stock. Ready to ship.",
+      "productUrl": "https://www.crateandbarrel.com/oxo-twist-and-pour-salad-dressing-mixer/s207560",
+      "registryUrl": "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+      "image": "/images/registry/crate-and-barrel/oxo-salad-dressing-mixer.jpg",
+      "blurb": "A twist-to-mix bottle that blends, pours and stores homemade salad dressing without drips.",
+      "specs": {
+        "Dimensions": "3.7\"W x 3.2\"D x 8.2\"H",
+        "Material": "BPA-free plastic"
+      },
+      "matchConfidence": "high",
+      "note": "Holds up to 14 oz per OXO's own site.",
+      "gallery": [
+        "https://cb.scene7.com/is/image/Crate/OXOTwistNPourSaladDrsngMkrSSS21",
+        "https://cb.scene7.com/is/image/Crate/CB_SP24_GR_06_301_Det_001",
+        "https://cb.scene7.com/is/image/Crate/OXOTwistNPourSaladDrsngMkrSHS17",
+        "S21_TwistPourSalad207560_ProductVideo",
+        "S21_Oxo_SaladDressing_207560_ProductVideo",
+        "https://cb.scene7.com/is/image/Crate/OXOTwstPrSaladDrsMxAV3SSS21_VND",
+        "https://cb.scene7.com/is/image/Crate/OXOTwstPrSaladDrsMxAV4SSS21_VND",
+        "https://cb.scene7.com/is/image/Crate/OXOTwstPrSaladDrsMxAV2SSS21_VND",
+        "https://cb.scene7.com/is/image/Crate/OXOTwistNPourSaladDrsngMkrS17",
+        "https://cb.scene7.com/is/image/Crate/OXOTwstPrSaladDrsMxAVSSS21_VND"
+      ],
+      "description": "Stir, serve, and store salad dressing in one convenient container. Twist-activated propeller easily mixes oil, vinegar and other ingredients. The mixer has a drip-free spout for pouring and a leak-proof, airtight seal to keep dressings fresh.",
+      "details": [
+        "Plastic",
+        "BPA-free",
+        "Measurement markings included",
+        "Easy-grip nonslip ring",
+        "Leak-proof, airtight seal",
+        "1.75-cup capacity",
+        "Dishwasher-safe",
+        "Imported"
+      ],
+      "dimensions": {
+        "Overall Dimensions": "3.7\"W x 3.2\"D x 8.2\"H"
+      },
+      "rating": 4.6,
+      "reviewCount": 91
+    },
+    {
+      "id": "oxo-meat-tenderizer",
+      "store": "crate-and-barrel",
+      "sku": "444815",
+      "name": "OXO Meat Tenderizer",
+      "price": 24.95,
+      "regularPrice": null,
+      "priceLabel": null,
+      "quantityRequested": 1,
+      "quantityPurchased": 0,
+      "stock": "In stock. Ready to ship.",
+      "productUrl": "https://www.crateandbarrel.com/oxo-meat-tenderizer/s444815",
+      "registryUrl": "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+      "image": "/images/registry/crate-and-barrel/oxo-meat-tenderizer.jpg",
+      "blurb": "A two-sided mallet for pounding chicken thin or tenderizing tougher cuts of meat.",
+      "specs": {
+        "Material": "Stainless steel, steel alloy, polypropylene and Santoprene",
+        "Care": "Top-rack dishwasher-safe",
+        "Dimensions": "3\"W x 10\"D x 1\"H"
+      },
+      "matchConfidence": "high",
+      "note": null,
+      "gallery": [
+        "https://cb.scene7.com/is/image/Crate/OXOMeatTenderizerSHF16",
+        "https://cb.scene7.com/is/image/Crate/OXOMeatTenderizerAV3SSS21_VND",
+        "https://cb.scene7.com/is/image/Crate/SteelMeatTenderizerLLS9",
+        "OXO_Meat_Tenderizer-AVS",
+        "https://cb.scene7.com/is/image/Crate/OXOMeatTenderizerAVSSS21_VND",
+        "https://cb.scene7.com/is/image/Crate/SteelMeatTenderizerAVS9"
+      ],
+      "description": "OXO® nonstick, dual-purpose utensil tenderizes meats with the ridged side, pounds with the flat side. Great for prepping steaks, chops, and chicken breasts to an even thickness for low-fat, consistent cooking.",
+      "details": [
+        "Stainless steel, steel alloy, polypropylene and Santoprene®",
+        "Top-rack dishwasher-safe",
+        "Imported"
+      ],
+      "dimensions": {
+        "Overall Dimensions": "3\"W x 10\"D x 1\"H"
+      },
+      "rating": 4.9,
+      "reviewCount": 104
+    },
+    {
+      "id": "aspen-glass-pitcher",
+      "store": "crate-and-barrel",
+      "sku": "592635",
+      "name": "Aspen 86-Oz. Glass Pitcher",
+      "price": 29.95,
+      "regularPrice": null,
+      "priceLabel": null,
+      "quantityRequested": 1,
+      "quantityPurchased": 0,
+      "stock": "In stock. Ready to ship.",
+      "productUrl": "https://www.crateandbarrel.com/aspen-86-oz.-glass-pitcher/s592635",
+      "registryUrl": "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+      "image": "/images/registry/crate-and-barrel/aspen-glass-pitcher.jpg",
+      "blurb": "A large clear glass pitcher for serving water, lemonade or sangria at gatherings.",
+      "specs": {
+        "Dimensions": "7.5\" dia. x 10.5\"H",
+        "Material": "Handcrafted glass",
+        "Care": "Hand wash; not for hot liquids"
+      },
+      "matchConfidence": "high",
+      "note": "Made in Poland. Dimensions/care quoted from the Philippines C&B listing.",
+      "gallery": [
+        "https://cb.scene7.com/is/image/Crate/AspenGlassPitcher86ozSSF23",
+        "https://cb.scene7.com/is/image/Crate/AspenDrinkwareCHF23_11x8",
+        "https://cb.scene7.com/is/image/Crate/PeakPitcher86OzSSF20",
+        "https://cb.scene7.com/is/image/Crate/AspenGlassPitcher86ozROF23",
+        "https://cb.scene7.com/is/image/Crate/PeakPitcher86OzAVF18"
+      ],
+      "description": "Handcrafted in Poland with straight sides and a nice, sturdy sham, this handsome glass pitcher serves up lemonade or sangria in classic style.",
+      "details": [
+        "Handcrafted",
+        "Glass",
+        "86 oz. capacity",
+        "Hand wash",
+        "Not for use with hot liquids",
+        "Made in Poland"
+      ],
+      "dimensions": {
+        "Overall Dimensions": "7.5\" dia. x 10.5\"H"
+      },
+      "rating": 4.1,
+      "reviewCount": 256
+    },
+    {
+      "id": "over-sink-colander",
+      "store": "crate-and-barrel",
+      "sku": "604461",
+      "name": "Over-The-Sink Mesh Colander",
+      "price": 29.95,
+      "regularPrice": null,
+      "priceLabel": null,
+      "quantityRequested": 1,
+      "quantityPurchased": 0,
+      "stock": "In stock. Ready to ship.",
+      "productUrl": "https://www.crateandbarrel.com/over-the-sink-mesh-colander/s604461",
+      "registryUrl": "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+      "image": "/images/registry/crate-and-barrel/over-sink-colander.jpg",
+      "blurb": "A rectangular stainless mesh colander with extendable arms that rests across the sink.",
+      "specs": {
+        "Dimensions": "Overall Dimensions: 13.39\"W x 10\"D x 4.5\"H; Open: 22.5\"W x 10\"D x 4.5\"H",
+        "Material": "201 stainless steel mesh with rubber arm grips",
+        "Care": "Hand wash"
+      },
+      "matchConfidence": "high",
+      "note": "SKU confirmed on C&B Canada and US registry pages, but the US product page URL never appeared in results (only crateandbarrel.ca/over-the-sink-mesh-colander/s604461). Product URL slug taken from crateandbarrel.ca; confirm on the US site.",
+      "gallery": [
+        "https://cb.scene7.com/is/image/Crate/OverTheSinkMeshColanderSHF16",
+        "https://cb.scene7.com/is/image/Crate/CB_SP26_GR_17_307_Ver_001_v2_PDP",
+        "https://cb.scene7.com/is/image/Crate/OvertheSinkMeshClndrM213",
+        "https://cb.scene7.com/is/image/Crate/OvertheSinkMeshColanderJB14",
+        "https://cb.scene7.com/is/image/Crate/OverSinkMeshColanderAVS13",
+        "https://cb.scene7.com/is/image/Crate/OverSinkMeshColanderS13"
+      ],
+      "description": "Large colander in heavy-duty mesh with fine perforations prevents small particles from passing through while draining quickly. Rectangular shape accommodates larger and longer foods; extendable handles with protective grips fit virtually any sink.\n\nLooking for more kitchen essentials? Learn the difference between common kitchen knives to decide which are right for you.",
+      "details": [
+        "201 stainless steel punching hole material",
+        "Rubber arm grips",
+        "Hand wash",
+        "See product disclosures, including California AB1200.",
+        "Imported"
+      ],
+      "dimensions": {
+        "Overall Dimensions": "13.39\"W x 10\"D x 4.5\"H",
+        "Open": "22.5\"W x 10\"D x 4.5\"H"
+      },
+      "rating": 4.6,
+      "reviewCount": 508
+    },
+    {
+      "id": "marin-chip-and-dip",
+      "store": "crate-and-barrel",
+      "sku": "141537",
+      "name": "Marin White Stoneware Chip and Dip Server",
+      "price": 32.95,
+      "regularPrice": null,
+      "priceLabel": null,
+      "quantityRequested": 1,
+      "quantityPurchased": 0,
+      "stock": "In stock. Ready to ship.",
+      "productUrl": "https://www.crateandbarrel.com/marin-white-stoneware-chip-and-dip-server/s141537",
+      "registryUrl": "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+      "image": "/images/registry/crate-and-barrel/marin-chip-and-dip.jpg",
+      "blurb": "A white stoneware platter with a built-in dip bowl, made for chips, salsa and game days.",
+      "specs": {
+        "Dimensions": "13.25\" dia. x 2.75\"H",
+        "Material": "Handcrafted stoneware, white glaze",
+        "Care": "Dishwasher-, microwave- and oven-safe to 300F"
+      },
+      "matchConfidence": "high",
+      "note": "Made in Portugal. Alternate slugs also seen: /marin-white-chip-and-dip/s141537, /marin-white-chip-and-dip-server/s141537.",
+      "gallery": [
+        "https://cb.scene7.com/is/image/Crate/MarinWhtChipDip13p25inSSS20",
+        "https://cb.scene7.com/is/image/Crate/MarinWhiteChipNDip13p25inSHF15",
+        "https://cb.scene7.com/is/image/Crate/MarinWhtChipNDipS11"
+      ],
+      "description": "Artisanal ceramic chip and dip is glazed a soft white with subtle hand-antiquing on the freeform rims. Crafted by talented artisans, the oven-safe serving piece serves up chips and guacamole, pretzels and cheddar-beer dip or fruit and whipped cream cheese. Our exclusive chip and dip pairs perfectly with the rest of our coveted Marin dinnerware and serving collection.",
+      "details": [
+        "Handcrafted",
+        "Stoneware",
+        "Dishwasher-, microwave- and oven-safe to 300 degrees",
+        "Made in Portugal"
+      ],
+      "dimensions": {
+        "Overall Dimensions": "13.25\" dia. x 2.75\"H"
+      },
+      "rating": 4.5,
+      "reviewCount": 123
+    },
+    {
+      "id": "oxo-box-grater",
+      "store": "crate-and-barrel",
+      "sku": "516249",
+      "name": "OXO Box Grater with Removable Zester",
+      "price": 37.95,
+      "regularPrice": null,
+      "priceLabel": null,
+      "quantityRequested": 1,
+      "quantityPurchased": 0,
+      "stock": "In stock. Ready to ship.",
+      "productUrl": "https://www.crateandbarrel.com/oxo-box-grater-with-removable-zester/s516249",
+      "registryUrl": "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+      "image": "/images/registry/crate-and-barrel/oxo-box-grater.jpg",
+      "blurb": "A four-sided grater with a detachable zester and catch container for cheese and citrus.",
+      "specs": {
+        "Dimensions": "3.4\"W x 4.5\"D x 12\"H",
+        "Material": "Stainless steel, silicone and plastic",
+        "Includes": "Box grater, detachable zester, lidded container with measurement markings"
+      },
+      "matchConfidence": "high",
+      "note": "Zola lists it as dishwasher-safe, but C&B listing did not confirm care.",
+      "gallery": [
+        "https://cb.scene7.com/is/image/Crate/OXOBoxGraterWRmvblZesterSHS20",
+        "https://cb.scene7.com/is/image/Crate/OXOBoxGraterWRmvblZesterROS20",
+        "https://cb.scene7.com/is/image/Crate/OXOBoxGrtrWRmvZstrAV2SHS21_VND",
+        "S21_BoxGraterZester516249_ProductVideo",
+        "https://cb.scene7.com/is/image/Crate/OXOBoxGrtrWRmvZstrAV3SHS21_VND",
+        "https://cb.scene7.com/is/image/Crate/OXOBoxGrtrWRmvZstrAV4SHS21_VND",
+        "https://cb.scene7.com/is/image/Crate/OXOBoxGrtrWRmvZstrAV5SHS21_VND",
+        "https://cb.scene7.com/is/image/Crate/OXOBoxGrtrWRmvZstrAVSHS21_VND",
+        "https://cb.scene7.com/is/image/Crate/OXOBoxGrtrWRmvZstrAV3SSS21_VND",
+        "https://cb.scene7.com/is/image/Crate/OXOBoxGrtrWRmvZstrAVSSS21_VND",
+        "https://cb.scene7.com/is/image/Crate/OXOBoxGraterWRmvblZesterS20"
+      ],
+      "description": "Grate, slice and zest with this easy-to-use gadget. The four-sided box grater includes a soft-grip handle, non-slip base and a stainless steel slicer, medium grater, coarse grater and removable zester. The zester pops out for easy use and cleanup when you just need citrus, cheese or chocolate zest. For neat grating and measuring, place the box grater over the clear plastic container, then snap on the lid to store your ingredients until you need them.\n\nOXO has been creating practical and accessible kitchen tools for over 25 years.",
+      "details": [
+        "Stainless steel, silicone and plastic",
+        "Detachable zester",
+        "Lidded container with measurement markings",
+        "Non-slip base",
+        "Top-rack dishwasher-safe",
+        "Imported"
+      ],
+      "dimensions": {
+        "Overall Dimensions": "3.4\"W x 4.5\"D x 12\"H"
+      },
+      "rating": 4.8,
+      "reviewCount": 111
+    },
+    {
+      "id": "bengals-boston-shaker",
+      "store": "crate-and-barrel",
+      "sku": "232498",
+      "name": "NFL Cincinnati Bengals Stainless Steel Boston Shaker",
+      "price": 39.95,
+      "regularPrice": null,
+      "priceLabel": null,
+      "quantityRequested": 1,
+      "quantityPurchased": 0,
+      "stock": "In stock. Ready to ship.",
+      "productUrl": "https://www.crateandbarrel.com/nfl-cincinnati-bengals-stainless-steel-boston-shaker/s232498",
+      "registryUrl": "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+      "image": "/images/registry/crate-and-barrel/bengals-boston-shaker.jpg",
+      "blurb": "A two-piece stainless cocktail shaker branded for Bengals fans who like a game-day drink.",
+      "specs": {
+        "Dimensions": "3.75\" dia. x 12.25\"H",
+        "Material": "Stainless steel, 24 oz.",
+        "Care": "Dishwasher-safe",
+        "Includes": "2-piece Boston shaker"
+      },
+      "matchConfidence": "high",
+      "note": "Page not archived. Image name follows the C&B NFL pattern and was confirmed on their image server; details from search results and the plain Boston shaker page.",
+      "gallery": [
+        "https://cb.scene7.com/is/image/Crate/StainlessSteelBostonShakerBNGNFLPRSHS26"
+      ],
+      "description": "A two-piece stainless steel Boston shaker etched with the Cincinnati Bengals logo, with a stamped fill line to mark the maximum pour.",
+      "details": [
+        "Stainless steel",
+        "24 oz.",
+        "Stamped fill line",
+        "Dishwasher-safe",
+        "Imported"
+      ],
+      "dimensions": {
+        "Overall Dimensions": "3.75\" dia. x 12.25\"H"
+      },
+      "rating": null,
+      "reviewCount": null
+    },
+    {
+      "id": "marin-oval-platter",
+      "store": "crate-and-barrel",
+      "sku": "156887",
+      "name": "Marin White Large Stoneware Oval Serving Platter",
+      "price": 44.95,
+      "regularPrice": null,
+      "priceLabel": null,
+      "quantityRequested": 1,
+      "quantityPurchased": 0,
+      "stock": "In stock. Ready to ship.",
+      "productUrl": "https://www.crateandbarrel.com/marin-white-large-stoneware-oval-serving-platter/s156887",
+      "registryUrl": "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+      "image": "/images/registry/crate-and-barrel/marin-oval-platter.jpg",
+      "blurb": "A generous white oval platter for carving a roast or setting out a holiday spread.",
+      "specs": {
+        "Dimensions": "20\"W x 14.5\"D x 2\"H",
+        "Material": "Handcrafted stoneware, soft white glaze",
+        "Care": "Dishwasher-, microwave- and oven-safe to 300F"
+      },
+      "matchConfidence": "high",
+      "note": "Alternate slug also seen: /marin-white-large-oval-serving-platter/s156887.",
+      "gallery": [
+        "https://cb.scene7.com/is/image/Crate/MarinWhtOvalPlatterLrgSSS20",
+        "https://cb.scene7.com/is/image/Crate/CB_H21_TX_49_202_Vert_Turkey_003_Hero",
+        "https://cb.scene7.com/is/image/Crate/CB_H21_TX_49_202_Vert_GreenBeans_004_Hero",
+        "https://cb.scene7.com/is/image/Crate/MarinWhiteServewareJL16",
+        "https://cb.scene7.com/is/image/Crate/H20_207_SP_2_Det_005_FINAL",
+        "https://cb.scene7.com/is/image/Crate/CB_H21_TX_9_202_Sq-Vert_002_Hero",
+        "https://cb.scene7.com/is/image/Crate/CB_F21_TX_45_110_Vert_RS_001_PDP",
+        "https://cb.scene7.com/is/image/Crate/CB_F24_RC_02_109_Ver_001",
+        "https://cdn.dashhudson.com/media/full/1616370280.191222222862.jpeg",
+        "https://cdn.dashhudson.com/media/full/1611819279.153574769706.jpeg",
+        "https://cdn.dashhudson.com/media/full/1601045496.416536683888.jpeg",
+        "https://cdn.dashhudson.com/media/full/1655216797.21771716483.jpeg"
+      ],
+      "description": "Artisanal ceramic platter is glazed a soft white with subtle hand-antiquing on the freeform rim. The unique form suits organic modern tables and is plenty chic for elegant occasions, while the durable stoneware is sturdy enough for use every day. Microwave-safe and oven-safe up to 300°F, our small oval serving platter is also dishwasher-safe for easy cleanup after family meals and dinner parties. For a coordinated dining experience, set a table with our Marin white appetizer plates, salad plates, dinner plates, bowls and other serving pieces, all Crate and Barrel exclusives. Due to its handcrafted nature, each platter will be slightly unique.",
+      "details": [
+        "Stoneware",
+        "Dishwasher-, microwave- and oven-safe to 300°F",
+        "Made in Portugal"
+      ],
+      "dimensions": {
+        "Overall Dimensions": "20\"W x 14.5\"D x 2\"H"
+      },
+      "rating": 4.8,
+      "reviewCount": 5852
+    },
+    {
+      "id": "aspen-cotton-napkins",
+      "store": "crate-and-barrel",
+      "sku": "545329",
+      "name": "Aspen Warm Natural Organic Cotton Napkins, Set of 8",
+      "price": 56.0,
+      "regularPrice": null,
+      "priceLabel": null,
+      "quantityRequested": 1,
+      "quantityPurchased": 0,
+      "stock": "In stock. Ready to ship.",
+      "productUrl": "https://www.crateandbarrel.com/aspen-warm-natural-organic-cotton-napkin-set-of-8/s545329",
+      "registryUrl": "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+      "image": "/images/registry/crate-and-barrel/aspen-cotton-napkins.jpg",
+      "blurb": "Eight soft organic cotton napkins in a warm oatmeal tone for everyday meals or dinner parties.",
+      "specs": {
+        "Dimensions": "20\"W x 20\"D x 0.75\"H",
+        "Material": "100% organic cotton",
+        "Care": "Machine wash cold, tumble dry; cool iron as needed; no bleach",
+        "Includes": "8 napkins"
+      },
+      "matchConfidence": "high",
+      "note": "Set page confirmed machine-washable. Size, material and detailed care come from the single-napkin listing (SKU 228614, US and Philippines pages), not the set page.",
+      "gallery": [
+        "https://cb.scene7.com/is/image/Crate/AspenNatCttnNpkS8SSF21",
+        "https://cb.scene7.com/is/image/Crate/AspenNatCttnNpkNatPlcmtSSF21",
+        "https://cb.scene7.com/is/image/Crate/AspenOrgCtnNpkWNROS23",
+        "https://cb.scene7.com/is/image/Crate/AspenOrgCtnNpkWNPRSHSSS23"
+      ],
+      "description": "Available in a range of saturated colors and modern neutrals, our Aspen table linens mix and match beautifully. This organic cotton napkin in a warm, natural hue is perfect for chic dinner parties and weeknight family meals and cleans up easily in the washing machine. Tailor-finished with ¾-inch hems and mitered corners--classic diagonal seaming that creates a crisp corner--the elegant-yet-easy-care napkin pairs beautifully with modern dinnerware, especially our exclusive Aspen collection.",
+      "details": [
+        "100% organic cotton",
+        "¾\" hems",
+        "Mitered corners",
+        "Machine wash cold, tumble dry; cool iron as needed",
+        "Do not bleach; do not dry clean",
+        "This item can be embroidered with a name or monogram, available in multiple fonts",
+        "Personalized items are not eligible for returns or exchanges",
+        "Made in India"
+      ],
+      "dimensions": {
+        "Overall Dimensions": "20\"W x 20\"D x 0.75\"H"
+      },
+      "rating": 4.7,
+      "reviewCount": 128
+    },
+    {
+      "id": "stainless-steel-bowls",
+      "store": "crate-and-barrel",
+      "sku": "290867",
+      "name": "4-Piece Stainless Steel Bowls",
+      "price": 59.95,
+      "regularPrice": null,
+      "priceLabel": null,
+      "quantityRequested": 1,
+      "quantityPurchased": 0,
+      "stock": "In stock. Ready to ship.",
+      "productUrl": "https://www.crateandbarrel.com/4-piece-stainless-steel-bowls/s290867",
+      "registryUrl": "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+      "image": "/images/registry/crate-and-barrel/stainless-steel-bowls.jpg",
+      "blurb": "Four nesting stainless prep bowls in graduated sizes for mixing, marinating and baking.",
+      "specs": {
+        "Dimensions": "5Qt: 10.23\" dia. x 5.59\"H; 3Qt: 8.46\" dia. x 4.72\"H; 1.5Qt: 6.9\" dia. x 3.93\"H; 0.75Qt: 5.5\" dia. x 2.95\"H",
+        "Material": "Stainless steel",
+        "Care": "Dishwasher-safe",
+        "Includes": "4 nesting bowls (0.75, 1.5, 3 and 5 qt.)"
+      },
+      "matchConfidence": "high",
+      "note": "Made in India.",
+      "gallery": [
+        "https://cb.scene7.com/is/image/Crate/StainlessSteelBowls4pcSHF19",
+        "https://cb.scene7.com/is/image/Crate/CB_SP26_GR_16_307_Ver_001_v2_PDP",
+        "https://cb.scene7.com/is/image/Crate/CB_SP23_ORG_2_302_Det_001_V1",
+        "https://cb.scene7.com/is/image/Crate/StainlessSteelBowls4pcF19"
+      ],
+      "description": "Whip, mix, marinate, toss, stir and serve in this essential set. Crafted of industrially beautiful stainless steel with rims and lips for a sturdy grip, this attractive and modern set nests for space-saving storage. Our exclusive four-piece set of stainless steel bowls includes 0.75-quart, 1.5-quart, 3-quart and 5-quart bowls.",
+      "details": [
+        "Stainless steel",
+        "Nesting",
+        "Dishwasher-safe",
+        "See product disclosures, including California AB1200.",
+        "Made in India"
+      ],
+      "dimensions": {
+        "5Qt": "10.23\" dia. x 5.59\"H",
+        "3Qt": "8.46\" dia. x 4.72\"H",
+        "1.5Qt": "6.9\" dia. x 3.93\"H",
+        "0.75Qt": "5.5\" dia. x 2.95\"H"
+      },
+      "rating": 4.8,
+      "reviewCount": 328
+    },
+    {
+      "id": "craft-espresso-cereal-bowls",
+      "store": "crate-and-barrel",
+      "sku": "289098",
+      "name": "Craft Espresso Stoneware Cereal Bowls, Set of 8",
+      "price": 67.95,
+      "regularPrice": 71.6,
+      "priceLabel": "Set Savings",
+      "quantityRequested": 1,
+      "quantityPurchased": 0,
+      "stock": "In stock. Ready to ship.",
+      "productUrl": "https://www.crateandbarrel.com/craft-espresso-stoneware-cereal-bowls-set-of-8/s289098",
+      "registryUrl": "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+      "image": "/images/registry/crate-and-barrel/craft-espresso-cereal-bowls.jpg",
+      "blurb": "Eight deep brown stoneware bowls sized for cereal, soup or a hearty salad.",
+      "specs": {
+        "Dimensions": "8\" dia.",
+        "Material": "Stoneware",
+        "Includes": "8 cereal bowls"
+      },
+      "matchConfidence": "high",
+      "note": "Height taken from the single-bowl listing (SKU 597855). Care not confirmed.",
+      "gallery": [
+        "https://cb.scene7.com/is/image/Crate/CraftEspStnCoupeCerealS8SSF25",
+        "https://cb.scene7.com/is/image/Crate/CraftEspStnDnrwrFSSF25",
+        "https://cb.scene7.com/is/image/Crate/CraftEspStnCoupeCerealAVSSF25",
+        "https://cb.scene7.com/is/image/Crate/CraftEspStnCoupeCerealSSF25",
+        "https://cdn.dashhudson.com/media/full/1650468433.974864734361.jpeg"
+      ],
+      "description": "Our bestselling Craft dinnerware is all about elegant curves and modern silhouettes in a palette of chic, liveable neutrals. The color of rich espresso, a deep brown glaze calls attention to the bowl's contemporary contours. Round out your Craft collection with this set of eight bowls, or gift a friend, host, new homeowner or couple-to-be.",
+      "details": [
+        "Glazed stoneware",
+        "45-oz. capacity",
+        "Flatware may leave more visible marks on matte dinnerware, removable with Bar Keepers Friend or other gentle powdered cleaner",
+        "Dishwasher- and microwave-safe",
+        "Set: 8 bowls",
+        "Made in Portugal"
+      ],
+      "dimensions": {
+        "Overall Dimensions": "8\" dia."
+      },
+      "rating": 4.3,
+      "reviewCount": 239
+    },
+    {
+      "id": "craft-espresso-salad-plates",
+      "store": "crate-and-barrel",
+      "sku": "289056",
+      "name": "Craft Espresso Stoneware Coupe Salad Plates, Set of 8",
+      "price": 67.95,
+      "regularPrice": 71.6,
+      "priceLabel": "Set Savings",
+      "quantityRequested": 1,
+      "quantityPurchased": 0,
+      "stock": "In stock. Ready to ship.",
+      "productUrl": "https://www.crateandbarrel.com/craft-espresso-stoneware-coupe-salad-plates-set-of-8/s289056",
+      "registryUrl": "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+      "image": "/images/registry/crate-and-barrel/craft-espresso-salad-plates.jpg",
+      "blurb": "Eight rimless espresso-brown stoneware plates for salads, appetizers and desserts.",
+      "specs": {
+        "Dimensions": "8\" dia. x 1.5\"H (each)",
+        "Material": "Stoneware",
+        "Includes": "8 salad plates"
+      },
+      "matchConfidence": "high",
+      "note": "Dimensions from the single-plate listing (SKU 597744), not the set page.",
+      "gallery": [
+        "https://cb.scene7.com/is/image/Crate/CraftEspStnCoupeSldPltS8SSF25",
+        "https://cb.scene7.com/is/image/Crate/CB_F25_THX_09_102_VER_002_PDP",
+        "https://cb.scene7.com/is/image/Crate/CB_F25_THX_01_107_Det_004_PDP",
+        "https://cb.scene7.com/is/image/Crate/CB_F25_THX_02_102_VER_001_PDP",
+        "https://cb.scene7.com/is/image/Crate/CraftEspStnDnrwrFSSF25",
+        "https://cb.scene7.com/is/image/Crate/CraftEspStnCoupeSldPltAVSSF25",
+        "https://cb.scene7.com/is/image/Crate/CraftEspStnCoupeSldPltSSF25"
+      ],
+      "description": "Our bestselling Craft dinnerware is all about elegant curves and modern silhouettes in a palette of chic, liveable neutrals. The color of rich espresso, a deep brown glaze calls attention to the saladplate's coupe shape and clean lines. Round out your Craft collection with this set of eight plates, or gift a friend, host, new homeowner or couple-to-be.",
+      "details": [
+        "Glazed stoneware",
+        "Flatware may leave more visible marks on matte dinnerware, removable with Bar Keepers Friend or other gentle powdered cleaner",
+        "Dishwasher- and microwave-safe",
+        "Set: 8 salad plates",
+        "Made in Portugal"
+      ],
+      "rating": 4.2,
+      "reviewCount": 192
+    },
+    {
+      "id": "craft-espresso-dinner-plates",
+      "store": "crate-and-barrel",
+      "sku": "289041",
+      "name": "Craft Espresso Stoneware Coupe Dinner Plates, Set of 8",
+      "price": 75.95,
+      "regularPrice": 79.6,
+      "priceLabel": "Set Savings",
+      "quantityRequested": 1,
+      "quantityPurchased": 0,
+      "stock": "In stock. Ready to ship.",
+      "productUrl": "https://www.crateandbarrel.com/craft-espresso-stoneware-coupe-dinner-plates-set-of-8/s289041",
+      "registryUrl": "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+      "image": "/images/registry/crate-and-barrel/craft-espresso-dinner-plates.jpg",
+      "blurb": "Eight rimless dinner plates in a rich espresso glaze for everyday meals and hosting.",
+      "specs": {
+        "Dimensions": "11\" dia. x 1.5\"H (each)",
+        "Material": "Stoneware",
+        "Includes": "8 dinner plates"
+      },
+      "matchConfidence": "high",
+      "note": "Dimensions from a search summary for the single plate (SKU 597662) with loosely attributed sources; treat as unverified.",
+      "gallery": [
+        "https://cb.scene7.com/is/image/Crate/CraftEspStnCoupeDnrPltS8SSF25",
+        "https://cb.scene7.com/is/image/Crate/CraftEspStnCoupeDnrPltSSF25",
+        "https://cb.scene7.com/is/image/Crate/CB_F25_THX_02_102_VER_001_PDP",
+        "https://cb.scene7.com/is/image/Crate/CraftEspStnDnrwrFSSF25",
+        "https://cb.scene7.com/is/image/Crate/CraftEspStnCoupeDnrPltAVSSF25",
+        "https://cdn.dashhudson.com/media/full/1650468433.974864734361.jpeg",
+        "https://cdn.dashhudson.com/media/full/1637006457.074550452663.jpeg"
+      ],
+      "description": "Our bestselling Craft dinnerware is all about elegant curves and modern silhouettes in a palette of chic, liveable neutrals. The color of rich espresso, a deep brown glaze calls attention to the dinner plate's coupe shape and clean lines. Round out your Craft collection with this set of eight plates, or gift a friend, host, new homeowner or couple-to-be.",
+      "details": [
+        "Glazed stoneware",
+        "Flatware may leave more visible marks on matte dinnerware, removable with Bar Keepers Friend or other gentle powdered cleaner",
+        "Dishwasher- and microwave-safe",
+        "Set: 8 dinner plates",
+        "Made in Portugal"
+      ],
+      "rating": 3.9,
+      "reviewCount": 342
+    },
+    {
+      "id": "glass-food-storage-set",
+      "store": "crate-and-barrel",
+      "sku": "461934",
+      "name": "20-Piece Round Glass Food Storage Set with Dark Acacia Lids",
+      "price": 79.95,
+      "regularPrice": null,
+      "priceLabel": null,
+      "quantityRequested": 1,
+      "quantityPurchased": 0,
+      "stock": "In stock. Ready to ship.",
+      "productUrl": "https://www.crateandbarrel.com/crate-and-barrel-20-piece-round-glass-food-storage-container-set-with-dark-acacia-wood-lids/s461934",
+      "registryUrl": "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+      "image": "/images/registry/crate-and-barrel/glass-food-storage-set.jpg",
+      "blurb": "Stackable glass containers with dark wood lids for storing leftovers and pantry staples.",
+      "specs": {
+        "Dimensions": "15\"W x 7.4\"D x 9.17\"H",
+        "Material": "Borosilicate glass; FSC-certified acacia wood lids with walnut stain and silicone gaskets",
+        "Includes": "10 containers with lids: five 1-cup, three 2-cup, one 4-cup, one 7-cup"
+      },
+      "matchConfidence": "high",
+      "note": "Piece breakdown and materials from the Costa Rica C&B listing. Alternate US slugs also seen.",
+      "gallery": [
+        "https://cb.scene7.com/is/image/Crate/RoundDkWoodGlsStrg20pSSF23",
+        "https://cb.scene7.com/is/image/Crate/CB_F23_KI_26_104_Hor-Vert_001",
+        "https://cb.scene7.com/is/image/Crate/0135_AcaciaStrgS20_a",
+        "https://cb.scene7.com/is/image/Crate/0135_AcaciaStrgS20_b",
+        "https://cb.scene7.com/is/image/Crate/RoundDkWoodGlsStrg20pAVSSF23"
+      ],
+      "description": "Beautify and organize leftovers, snacks and essential ingredients in our acacia-topped round storage containers. Fitted with silicone gaskets, the durable borosilicate glass canisters close securely with an airtight seal. The dark-stained wood contrasts with the clear glass below for a modern organic look stacked in the refrigerator, in a cabinet or on open shelving. Our exclusive 20-piece set includes five 1-cup, three 2-cup, one 4-cup and one 7-cup lidded containers.\n\nBy choosing FSC®-certified products, you are supporting responsible management of the world's forests.",
+      "details": [
+        "FSC®-certified acacia wood lids with walnut stain",
+        "Borosilicate glass containers",
+        "Silicone gaskets on lids",
+        "Stackable",
+        "Set includes five 1-cup, three 2-cup, one 4-cup and one 7-cup lidded containers",
+        "Glass containers are freezer-, microwave- and oven-safe to 500°F",
+        "Dishwasher-safe containers; hand wash lids",
+        "Features FSC®-certified wood from forests that are responsibly managed to be environmentally sound and socially beneficial",
+        "Imported"
+      ],
+      "dimensions": {
+        "Overall Dimensions": "15\"W x 7.4\"D x 9.17\"H"
+      },
+      "rating": 4.1,
+      "reviewCount": 205
+    },
+    {
+      "id": "turkish-cotton-towels",
+      "store": "crate-and-barrel",
+      "sku": "357064",
+      "name": "Classic Organic Turkish Cotton Taupe Towels, Set of 6",
+      "price": 119.95,
+      "regularPrice": 145.7,
+      "priceLabel": "Set Savings",
+      "quantityRequested": 1,
+      "quantityPurchased": 0,
+      "stock": "In stock. Ready to ship.",
+      "productUrl": "https://www.crateandbarrel.com/classic-organic-turkish-cotton-taupe-towels-set-of-6/s357064",
+      "registryUrl": "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+      "image": "/images/registry/crate-and-barrel/turkish-cotton-towels.jpg",
+      "blurb": "A plush six-piece towel set in soft taupe, covering bath, hand and face.",
+      "specs": {
+        "Material": "Double-ply organic Turkish cotton",
+        "Includes": "2 bath towels, 2 hand towels, 2 washcloths"
+      },
+      "matchConfidence": "high",
+      "note": "Page not archived. Image confirmed from the taupe swatch set on the sibling set-of-6 page; details from the same collection.",
+      "gallery": [
+        "https://cb.scene7.com/is/image/Crate/TurkishOrgTaupeTowelsS6SSS23",
+        "https://cb.scene7.com/is/image/Crate/TurkishOrgTaupeBathTowelSSS23",
+        "https://cb.scene7.com/is/image/Crate/TurkishOrgTaupeHandTowelSSS23",
+        "https://cb.scene7.com/is/image/Crate/TurkishOrgTaupeWshclthSSS23"
+      ],
+      "description": "Luxuriously plush towels made with Turkish organic cotton yarn. Double-ply threads add strength and durability, and a looped construction helps them dry quickly. Washing makes them even more absorbent and soft.",
+      "details": [
+        "100% Turkish certified organic cotton long-staple, double ply threads",
+        "800 gram",
+        "Set includes 2 bath towels, 2 hand towels and 2 washcloths",
+        "Can be embroidered with a name or monogram",
+        "Machine wash cold, tumble dry low; warm iron as needed",
+        "Use non-chlorine bleach only",
+        "Made in Turkey"
+      ],
+      "rating": null,
+      "reviewCount": null
+    },
+    {
+      "id": "kitchenaid-pasta-attachment",
+      "store": "crate-and-barrel",
+      "sku": "686656",
+      "name": "KitchenAid 3-in-1 Pasta Attachment",
+      "price": 249.95,
+      "regularPrice": null,
+      "priceLabel": null,
+      "quantityRequested": 1,
+      "quantityPurchased": 0,
+      "stock": "In stock. Ready to ship.",
+      "productUrl": "https://www.crateandbarrel.com/kitchenaid-3-in-1-pasta-attachment/s686656",
+      "registryUrl": "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+      "image": "/images/registry/crate-and-barrel/kitchenaid-pasta-attachment.jpg",
+      "blurb": "A stand mixer attachment that rolls pasta sheets and cuts fettuccine or spaghetti at home.",
+      "specs": {
+        "Dimensions": "10.4\"W x 6.5\"D x 2.4\"H"
+      },
+      "matchConfidence": "high",
+      "note": "SKU 686656 confirmed from zoomed registry screenshot.",
+      "gallery": [
+        "https://cb.scene7.com/is/image/Crate/KitchenAidPastaRllrAV3SSS26_VND",
+        "https://cb.scene7.com/is/image/Crate/CB_SP26_SC_01_302_VER_001_v4_PDP",
+        "https://cb.scene7.com/is/image/Crate/CB_SP26_SC_01_302_VER_002_PDP",
+        "https://cb.scene7.com/is/image/Crate/KitchenAidPastaRllrAV2SHS26_VND",
+        "https://cb.scene7.com/is/image/Crate/KitchenAidPastaRllrAVSHS26_VND",
+        "https://cb.scene7.com/is/image/Crate/KitchenAidPastaRllrSSS26_VND",
+        "https://cb.scene7.com/is/image/Crate/KitchenAidPastaRllrAVSSS26_VND",
+        "https://cb.scene7.com/is/image/Crate/KitchenAidPastaRllrAV2SSS26_VND"
+      ],
+      "description": "Fresh homemade pasta is yours, thanks to this three-in-one attachment from KitchenAid. Powered by your KitchenAid stand mixer (sold separately), the three-in-one addition creates authentic fresh pasta from scratch quickly and easily. Durable stainless steel rollers create smooth, five-inch sheets of pasta with your choice of eight thickness settings. Built-in blades cut your dough sheets into fettuccine or spaghetti, or you can use them whole for lasagna and ravioli. This versatile attachment also rolls out dumpling wrappers, tortillas and more.",
+      "details": [
+        "3-in-1: rolls out pasta dough and cuts fettuccine or spaghetti",
+        "Pasta dough sheets can also be used for lasagna and ravioli",
+        "Also rolls out dumpling wrappers, tortillas, pastry and pizza dough",
+        "Rolls 5\" wide sheets with 8 thickness settings",
+        "Fits all KitchenAid® stand mixers (sold separately)",
+        "Stainless steel",
+        "Made without PFAS",
+        "Includes removable cover and cleaning brush",
+        "Wipe removable parts clean; brush base clean",
+        "Imported"
+      ],
+      "dimensions": {
+        "Overall Dimensions": "10.4\"W x 6.5\"D x 2.4\"H"
+      },
+      "rating": 5.0,
+      "reviewCount": 46,
+      "salePriceSeen": {
+        "price": 179.95,
+        "label": "Sale",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "serene-duvet-cover",
+      "store": "crate-and-barrel",
+      "sku": "675080",
+      "name": "Serene Washed Organic Cotton Sateen King Duvet Cover, Clay Taupe",
+      "price": 219.95,
+      "regularPrice": null,
+      "priceLabel": null,
+      "quantityRequested": 1,
+      "quantityPurchased": 0,
+      "stock": "In stock. Ready to ship.",
+      "productUrl": "https://www.crateandbarrel.com/serene-washed-organic-cotton-sateen-clay-taupe-king-duvet-cover/s675080",
+      "registryUrl": "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+      "image": "/images/registry/crate-and-barrel/serene-duvet-cover.jpg",
+      "blurb": "A smooth, washed organic sateen king duvet cover in a soft clay taupe.",
+      "specs": {
+        "Material": "Washed organic cotton sateen",
+        "Dimensions": "106\"W x 96\"H"
+      },
+      "matchConfidence": "high",
+      "note": "SKU 675080 confirmed from zoomed registry screenshot.",
+      "gallery": [
+        "https://cb.scene7.com/is/image/Crate/SrnWshdCttnStnClyTpFllQnDvtCHF26",
+        "https://cb.scene7.com/is/image/Crate/SrnWshdCttnStnClyTpFllQnDAVSSF26",
+        "https://cb.scene7.com/is/image/Crate/SrnWshdCttnStnClyTpFllQnAV2SSF26",
+        "https://cb.scene7.com/is/image/Crate/SrnWshdCttnStnClyTpFllQnDvtSSF26",
+        "https://cb.scene7.com/is/image/Crate/SrnWshdCttnStnClyTpFllQnDSOSSF26",
+        "https://cb.scene7.com/is/image/Crate/SrnWshdCttnStnDvtStckCHF26",
+        "https://cb.scene7.com/is/image/Crate/cb_dLP_20260305_beddingbyfabric_OrganicWashedSateen"
+      ],
+      "description": "For an ultra-sophisticated yet supersoft sleep, our new Serene collection makes the bed with silky organic cotton sateen. The satiny-smooth duvet cover feels cool to the touch, while the sateen weave keeps you warm. Elegant hemstitching borders the cover with a delightful detail we can't resist. Layer with our other lustrous Serene bedding in tranquil hues to create a luxurious retreat.\n\nDuvet inserts also available.",
+      "details": [
+        "100% organic cotton, grown without chemicals or pesticides",
+        "300-thread-count",
+        "Sateen weave",
+        "Hemstitch detail",
+        "Reverses to same",
+        "3/4\" flange tailoring",
+        "Inner ties and button closure keep duvet insert (sold separately) securely in place",
+        "Passes OEKO-TEX® STANDARD 100 textile safety tests",
+        "Made in India"
+      ],
+      "dimensions": {
+        "Overall Dimensions": "106\"W x 96\"H"
+      },
+      "rating": 3.5,
+      "reviewCount": 6
+    },
+    {
+      "id": "le-creuset-bakeware-set",
+      "store": "crate-and-barrel",
+      "sku": "314713",
+      "name": "Le Creuset Heritage 5-Piece Stoneware Bakeware Set, Thyme",
+      "price": 239.96,
+      "regularPrice": 318.8,
+      "priceLabel": "Set Savings",
+      "quantityRequested": 1,
+      "quantityPurchased": 0,
+      "stock": "Ships after Sun, Nov 29",
+      "productUrl": "https://www.crateandbarrel.com/le-creuset-heritage-thyme-5-piece-stoneware-bakeware-set/s314713",
+      "registryUrl": "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+      "image": "/images/registry/crate-and-barrel/le-creuset-bakeware-set.jpg",
+      "blurb": "A five-piece Le Creuset baking set in a sage-green glaze, exclusive to Crate & Barrel.",
+      "specs": {
+        "Material": "Stoneware with grey-green enamel glaze",
+        "Dimensions": "Pie Dish: 12\"W x 12\"D x 2.3\"H; Square Dish: 9.2\"W x 11.1\"D x 2.2\"H; Loaf Dish: 5.3\"W x 10.7\"D x 3.6\"H; Rect Baker W Lid: 15\"W x 9.4\"D x 5.9\"H"
+      },
+      "matchConfidence": "high",
+      "note": "Piece list not confirmed for Thyme. Sibling sets (Chambray/White) include pie dish, loaf pan, square baker and lidded rectangular baker.",
+      "gallery": [
+        "https://cb.scene7.com/is/image/Crate/LeCreusetThyme5pcSetSSS24",
+        "https://cb.scene7.com/is/image/Crate/d_BakewarebyMaterial_CarouselPDP_Stoneware_0220"
+      ],
+      "description": "Le Creuset bakeware in a fresh, earthy new hue inspired by thyme, exclusively at Crate & Barrel. Grey-green enamel glazes this gorgeous five-piece set. Based on vintage designs from Le Creuset's early days, the baking dishes feature traditional styling with scalloped details. Crafted of dense stoneware, the pans block moisture absorption to prevent cracking and crazing. Nearly non-stick interiors resist sticking, effortlessly release food and clean up easily. Ideal for serving family dinners and holiday feasts, the pie dish, loaf pan, square baker and rectangular baking dish with lid go beautifully from the oven to the table.\n\nRevered by both professional chefs and home cooks since its 1925 debut, Le Creuset's classic cookware is prized for its utilitarian beauty and unsurpassed heat retention.",
+      "details": [
+        "Set includes: pie dish, loaf pan, square baker and 4-qt. lidded rectangular baker",
+        "Enamel-glazed stoneware",
+        "Nonporous and non-reactive enamel resists scratching, cracking, crazing, staining and flavor absorption",
+        "Metal utensil-safe",
+        "Dishwasher-, microwave-, freezer-, broiler- and oven-safe to 500°F",
+        "Made in Thailand"
+      ],
+      "dimensions": {
+        "Pie Dish": "12\"W x 12\"D x 2.3\"H",
+        "Square Dish": "9.2\"W x 11.1\"D x 2.2\"H",
+        "Loaf Dish": "5.3\"W x 10.7\"D x 3.6\"H",
+        "Rect Baker W Lid": "15\"W x 9.4\"D x 5.9\"H"
+      },
+      "rating": 4.0,
+      "reviewCount": 4
+    },
+    {
+      "id": "shark-matrix-robot-vacuum",
+      "store": "crate-and-barrel",
+      "sku": "545276",
+      "name": "Shark Matrix Self-Empty Robot Vacuum",
+      "price": 499.95,
+      "regularPrice": null,
+      "priceLabel": null,
+      "quantityRequested": 1,
+      "quantityPurchased": 0,
+      "stock": "In stock. Ready to ship.",
+      "productUrl": "https://www.crateandbarrel.com/shark-matrix-self-empty-robot-vacuum-cleaner/s545276",
+      "registryUrl": "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+      "image": "/images/registry/crate-and-barrel/shark-matrix-robot-vacuum.jpg",
+      "blurb": "A mapping robot vacuum that cleans in a grid pattern and empties itself into its dock.",
+      "specs": {
+        "Includes": "Robot vacuum, self-empty base, side brush",
+        "Dimensions": "13.39\"W x 13.39\"D x 4.19\"H"
+      },
+      "matchConfidence": "high",
+      "note": "Included-items list appeared in the search summary but its source page was not clearly C&B. Bagless base holds up to 45 days of debris (per Dwell).",
+      "gallery": [
+        "https://cb.scene7.com/is/image/Crate/SharkMatrixRobotVacSSF24_VND",
+        "https://cb.scene7.com/is/image/Crate/SharkMatrixRobotVacAV2SHF24_VND",
+        "https://cb.scene7.com/is/image/Crate/SharkMatrixRobotVacAV4SHF24_VND",
+        "https://cb.scene7.com/is/image/Crate/SharkMatrixRobotVacAV6SHF24_VND",
+        "https://cb.scene7.com/is/image/Crate/SharkMatrixRobotVacAVSHF24_VND",
+        "https://cb.scene7.com/is/image/Crate/SharkMatrixRobotVacAV3SHF24_VND",
+        "https://cb.scene7.com/is/image/Crate/SharkMatrixRobotVacAV5SHF24_VND",
+        "https://cb.scene7.com/is/image/Crate/SharkMatrixRobotVacAVSSF24_VND"
+      ],
+      "description": "An ultra-powerful machine that vacuums and even empties its own dustbin, the Shark Matrix robot vacuum offers a complete clean of every inch of floor. The powerful vacuum leaves no surface behind, using precise 360-degree vision to build a detailed map of your home for fully autonomous movement and thorough cleaning. It also detects objects in its path to avoid collisions. When the battery is low, the Matrix automatically returns to the base, recharges and picks up right where it left off. The vacuum automatically empties itself into the base, which holds up to 45 days' worth of dirt (no bags required). Use the app to create on-demand cleaning areas, set cleaning schedules and establish no-go zones. Complete with a self-emptying base and anti-hair wrap brush, the vacuum is an excellent choice for active households with pets.",
+      "details": [
+        "Matrix Clean uses precision matrix grid to ensure thorough cleaning of the entire floor",
+        "360° LiDAR vision accurately maps home so robot can methodically clean as well as detect and avoid objects in its path",
+        "Recharge & Resume: the robot automatically returns to base when battery is low, recharges and continues cleaning where it left off",
+        "Vacuum automatically empties itself",
+        "Bagless base holds up to 45 days of dirt and debris",
+        "Anti-hair wrap Self-Cleaning Brushroll pulls up debris, hair and dirt from all surfaces",
+        "App allows you to spot clean, customize cleaning areas and schedule cleanings",
+        "Suitable for use on carpet and hardwood floors",
+        "5.5' black cord",
+        "Plastic, metal and rubber construction",
+        "Hand wash all removable parts",
+        "Imported"
+      ],
+      "dimensions": {
+        "Overall Dimensions": "13.39\"W x 13.39\"D x 4.19\"H"
+      },
+      "rating": 3.9,
+      "reviewCount": 289,
+      "salePriceSeen": {
+        "price": 249.95,
+        "label": "Sale",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "aire-linen-sheet-set",
+      "store": "crate-and-barrel",
+      "sku": "377755",
+      "name": "Aire European Linen Ditsy Floral King Sheet Set, Natural Beige",
+      "price": 319.95,
+      "regularPrice": null,
+      "priceLabel": null,
+      "quantityRequested": 1,
+      "quantityPurchased": 0,
+      "stock": "In stock. Ready to ship.",
+      "productUrl": "https://www.crateandbarrel.com/aire-natural-european-linen-ditsy-floral-natural-beige-king-bed-sheet-set/s377755",
+      "registryUrl": "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+      "image": "/images/registry/crate-and-barrel/aire-linen-sheet-set.jpg",
+      "blurb": "A king linen sheet set with a small vintage-style floral print on natural beige.",
+      "specs": {
+        "Material": "European linen",
+        "Care": "Do not bleach; tumble dry low; iron medium",
+        "Includes": "1 flat sheet, 1 fitted sheet, 2 king pillowcases",
+        "Dimensions": "Overall Dimensions: 108\"W x 105\"H; Case: 20\"W x 40\"H; Pocket Depth: 15\"D; Fitted: 78\"W x 80\"H; Flat: 108\"W x 105\"H"
+      },
+      "matchConfidence": "high",
+      "note": "Care quoted from the queen version of the same pattern. Sibling listings say 100% EUROPEAN FLAX-certified linen. Alternate slug also seen.",
+      "gallery": [
+        "https://cb.scene7.com/is/image/Crate/AireNtErFlxLnFlrNBgQnShtSSS26",
+        "https://cb.scene7.com/is/image/Crate/AireNtErFlxLnFlrNBgQnShtAVSSS26",
+        "https://cb.scene7.com/is/image/Crate/CB_SP26_SML_06_305_DET_003_PDP",
+        "https://cb.scene7.com/is/image/Crate/cb_dLP_20260305_beddingbyfabric_Linen"
+      ],
+      "description": "This flower-strewn sheet set charms with a hand-stamped look and feel we love. The ditsy--a delightful term for small-scale, scattered patterns--floral was inspired by vintage textiles. Our modern version updates the subtly slubbed texture and perfectly imperfect design with sustainably sourced materials. The blend of organic cotton and sustainable linen sleeps comfortably year-round with a relaxed drape, breathable comfort and luxurious softness. Pair the beige floral sheets with our other linen bedding in warm neutrals, or mix and match colors and patterns to keep the look fresh.\nBed pillowsalso available.",
+      "details": [
+        "59% Masters of FLAX FIBRE™-certified flax of European origin, from field to fibre, and 41% organic cotton",
+        "Soft, relaxed and breathable",
+        "Suitable for cool and hot sleepers",
+        "Inspired by the wildflowers of Australia, this sheet set adds painterly pattern to your bed. Palest blue flowers with sunny centers bloom atop warm grey foliage flourish, with scattered blossoms completing the print. Woven of organic cotton, these floral sheets caress with a relaxed washed finish that drapes gracefully and feels unbelievably soft from the first night. Pair the handsewn set with our other bedding in similarly subtle hues to make a modern bed.",
+        "Made in India",
+        "Handsewn hem",
+        "100% organic cotton, grown without chemicals or pesticides",
+        "200-thread-count",
+        "Printed",
+        "Soft, relaxed and breathable",
+        "Suitable for cool and hot sleepers",
+        "Due to the handcrafted technique, subtle variations are to be expected",
+        "Passes OEKO-TEX® STANDARD 100 textile safety tests",
+        "Set: Fitted sheet, flat sheet and 2 king pillowcases",
+        "Due to the fiber's natural coloration, subtle variations in hue are to be expected",
+        "Passes OEKO-TEX® STANDARD 100 textile safety tests",
+        "Made in India"
+      ],
+      "dimensions": {
+        "Overall Dimensions": "108\"W x 105\"H",
+        "Case": "20\"W x 40\"H",
+        "Pocket Depth": "15\"D",
+        "Fitted": "78\"W x 80\"H",
+        "Flat": "108\"W x 105\"H"
+      },
+      "rating": 3.7,
+      "reviewCount": 156,
+      "salePriceSeen": {
+        "price": 255.96,
+        "label": "Sale",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "le-creuset-dutch-oven",
+      "store": "crate-and-barrel",
+      "sku": "610858",
+      "name": "Le Creuset Signature 6.5-Qt. Deep Round Dutch Oven, Thyme",
+      "price": 289.95,
+      "regularPrice": 460.0,
+      "priceLabel": "Special",
+      "quantityRequested": 1,
+      "quantityPurchased": 0,
+      "stock": "In stock. Ready to ship.",
+      "productUrl": "https://www.crateandbarrel.com/le-creuset-signature-6.5-qt.-thyme-enameled-cast-iron-deep-round-dutch-oven/s610858",
+      "registryUrl": "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+      "image": "/images/registry/crate-and-barrel/le-creuset-dutch-oven.jpg",
+      "blurb": "A deep 6.5-quart Le Creuset Dutch oven in a sage-green Thyme color, exclusive to Crate & Barrel.",
+      "specs": {
+        "Dimensions": "10.8\"W x 13.9\"D x 7.6\"H",
+        "Material": "Enameled cast iron"
+      },
+      "matchConfidence": "high",
+      "note": "Also seen as https://crateandbarrel.com/le-creuset-signature-6.5-qt.-thyme-enameled-cast-iron-deep-round-dutch-oven/s610858 (no www). Care not confirmed for this size; sibling pages say dishwasher-safe, handwashing recommended.",
+      "gallery": [
+        "https://cb.scene7.com/is/image/Crate/LeCreu6p5qDRnDchOvThymSSS26",
+        "https://cb.scene7.com/is/image/Crate/LeCreu6p5qDRnDchOvnsFSSS26",
+        "https://cb.scene7.com/is/image/Crate/LeCreu6p5qDRnDchOvThymAV2SSS26",
+        "S21_LeCreuset_ENAMELED_CAST_IRON_General_CleaningV",
+        "S24_LeCreuset_CasstIron_DutchOvenRound",
+        "https://cb.scene7.com/is/image/Crate/LeCreu6p5qDRnDchOvThymAVSSS26",
+        "https://cb.scene7.com/is/image/Crate/CB_PDP_20260122_byMaterial_Enameled-CastIron",
+        "https://cb.scene7.com/is/image/Crate/LeCreusetSgRndOvenAVSSS21_VND"
+      ],
+      "description": "A fresh, earthy new hue inspired by thyme, exclusively at Crate & Barrel. Enamel in warm grey-green glazes this deep Dutch oven with a smooth, shock-resistant finish, making it impervious to acid, alkali, odors and stains. The generously sized pot is perfect for soups and stews, and because of its depth is less prone to boil-overs or splatters. A smooth interior promotes caramelization and is impervious to acid, alkali, odors and stains. Topped with a gleaming gold-finished knob, the close-fitting lid creates a blanket of heat for moist and even cooking.\n\nRevered by both professional chefs and home cooks since its 1925 debut, Le Creuset's classic French cookware is prized for its utilitarian beauty and unsurpassed heat retention.",
+      "details": [
+        "Cast iron with enamel finish",
+        "Stainless steel knob with gold finish",
+        "Made without PFAS",
+        "Accommodates 6–7 servings",
+        "Easy-grip loop handles",
+        "No seasoning required",
+        "Impervious to acid, alkali, odors and stains",
+        "Resists chipping, cracking, crazing and scratching",
+        "Easy-to-clean",
+        "Excellent heat retention and distribution",
+        "Tight-fitting lid circulates steam and returns moisture to food",
+        "Safe to use with metal utensils",
+        "Compatible with all cooktops, including induction",
+        "Freezer- and oven-safe to 500°F",
+        "Not microwave-safe",
+        "Dishwasher-safe",
+        "We recommend hand washing to preserve product quality over time",
+        "Made in France"
+      ],
+      "dimensions": {
+        "Overall Dimensions": "10.8\"W x 13.9\"D x 7.6\"H"
+      },
+      "rating": 4.9,
+      "reviewCount": 141
+    },
+    {
+      "id": "vitamix-e320-blender",
+      "store": "crate-and-barrel",
+      "sku": "598695",
+      "name": "Vitamix Explorian E320 Blender",
+      "price": 379.95,
+      "regularPrice": null,
+      "priceLabel": null,
+      "quantityRequested": 1,
+      "quantityPurchased": 0,
+      "stock": "In stock. Ready to ship.",
+      "productUrl": "https://www.crateandbarrel.com/vitamix-explorian-e320-blender/s598695",
+      "registryUrl": "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+      "image": "/images/registry/crate-and-barrel/vitamix-e320-blender.jpg",
+      "blurb": "A powerful Vitamix blender with variable speeds for smoothies, soups and nut butters.",
+      "specs": {
+        "Dimensions": "8\"W x 11\"D x 18\"H"
+      },
+      "matchConfidence": "high",
+      "note": "C&B page shows 'This item is no longer available.' Vitamix lists a 64-oz. container and 2.2 HP motor (not from C&B). Search shows the C&B product page as no longer available, but the registry still listed it on sale. Confirm it can still be bought.",
+      "gallery": [
+        "https://cb.scene7.com/is/image/Crate/VitamixExplorE320BlndrSSF26_VND",
+        "https://cb.scene7.com/is/image/Crate/VitamixExplorE320BlndrAVSHF26_VND",
+        "https://cb.scene7.com/is/image/Crate/VitamixExplorE320BlndrAV5SHF26_VND",
+        "F26_PV_Vitamix_E320_Blender_598695",
+        "https://cb.scene7.com/is/image/Crate/VitamixExplorE320BlndrAV4SHF26_VND",
+        "https://cb.scene7.com/is/image/Crate/VitamixExplorE320BlndrAV7SHF26_VND",
+        "https://cb.scene7.com/is/image/Crate/VitamixExplorE320BlndrAV6SHF26_VND",
+        "https://cb.scene7.com/is/image/Crate/VitamixExplorE320BlndrAV2SHF26_VND",
+        "https://cb.scene7.com/is/image/Crate/VitamixExplorE320BlndrAVSSF26_VND"
+      ],
+      "description": "Vitamix's Explorian E320 blender not only tackles a wide range of prepping tasks, it has a sleek design that fits neatly under most overhead cabinets. Offering ten variable speeds, the workhouse blender creates everything from perfectly textured chunky salsas to velvety smooth purees. Tough ingredients are easily pulverized with the help of the powerful motor, four-inch blades and a pulse feature that provides a burst of power. Use the included tamper to push down frozen or bulky items toward the blade without having to stop and scrape.",
+      "details": [
+        "Dial with 10 variable speeds",
+        "Pulse feature delivers a burst of power",
+        "64-oz. Tritan ™container",
+        "Low-profile container fits easily under most cabinets",
+        "4-inch laser-cut stainless steel blades",
+        "3.5' cord",
+        "1440 watts",
+        "Easy Cleaning: With a drop of dish soap and warm water, your Vitamix® machine can clean itself in 30 to 60 seconds-no disassembly required",
+        "Includes base, container and tamper",
+        "Made in USA of Domestic and Imported Materials"
+      ],
+      "dimensions": {
+        "Overall Dimensions": "8\"W x 11\"D x 18\"H"
+      },
+      "rating": 4.4,
+      "reviewCount": 59,
+      "salePriceSeen": {
+        "price": 299.95,
+        "label": "Sale",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "our-place-cookware-set",
+      "store": "crate-and-barrel",
+      "sku": "628047",
+      "name": "Our Place 13-Piece Ceramic Nonstick Cookware Set, Steam",
+      "price": 359.95,
+      "regularPrice": null,
+      "priceLabel": null,
+      "quantityRequested": 1,
+      "quantityPurchased": 0,
+      "stock": "In stock. Ready to ship.",
+      "productUrl": "https://www.crateandbarrel.com/our-place-steam-ceramic-non-stick-13-piece-cookware-set/s628047",
+      "registryUrl": "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+      "image": "/images/registry/crate-and-barrel/our-place-cookware-set.jpg",
+      "blurb": "A 13-piece Our Place nonstick cookware set in a soft Steam color, with pans, pots and lids.",
+      "specs": {
+        "Material": "Ceramic nonstick",
+        "Dimensions": "Mini Perfect Pot: 16.9\"W x 8.5\"D x 6.77\"H; Mini Always Pot: 16.9\"W x 8.5\"D x 4.76\"H; Perfect Pot: 13.8\"W x 11\"D x 8.5\"H; Always Pan: 19.9\"W x 10.5\"D x 5.7\"H"
+      },
+      "matchConfidence": "high",
+      "note": "Exact 13-piece contents not confirmed. Alternate slugs also seen: /our-place-steam-13-piece-cookware-set/s628047, /our-place-steam-ceramic-non-stick-13-piece-cookware-set/s628047.",
+      "gallery": [
+        "https://cb.scene7.com/is/image/Crate/OP13pcSetSteamSSF25_VND",
+        "https://cb.scene7.com/is/image/Crate/OP13pcSetSteamAVSHF25_VND",
+        "https://cb.scene7.com/is/image/Crate/OP13pcSetSteamAV5SHF25_VND",
+        "https://cb.scene7.com/is/image/Crate/OP13pcSetSteamAV2SHF25_VND",
+        "https://cb.scene7.com/is/image/Crate/OP13pcSetSteamAV3SHF25_VND",
+        "https://cb.scene7.com/is/image/Crate/OP13pcSetSteamAV4SHF25_VND"
+      ],
+      "description": "Multi-functional and striking in fun, matte colors, Our Place's cookware tackles all your cooking tasks. The recycled aluminum pots and pans in the set are lightweight, durable and three times more heat conductive than stainless steel. Scaled deep for greater versatility, the cookware is coated in a proprietary ceramic non-stick coating for effortless cooking. Lids feature a domed design to promote self-basting and self-drain for convenient serving. Beechwood spoons and spatulas are included, notched ones attaching to the pegged handles to eliminate the need for space-consuming spoon rests.",
+      "details": [
+        "100% post-consumer recycled aluminum",
+        "Thermakind® ceramic non-stick interior coating made without PFAs",
+        "No seasoning required",
+        "Self-straining lid on pot, steam-release lid on pan",
+        "Beechwood spoons and spatulas, notched ones nesting on handle, eliminating need for spoon rests",
+        "Compatible with all cooktops, including induction",
+        "Do not use with metal utensils",
+        "Heat-resistant to 450°F",
+        "Hand wash; avoid abrasive sponges or cleaning agents",
+        "Set: 2.6-qt. lidded Always pan, 1.2-qt. Mini Always pan, 5.5-qt. lidded Perfect pot, 2.5-qt. lidded Mini Perfect pot, 2 spatulas, 2 spoons and 1 stainless steel steamer basket",
+        "Imported"
+      ],
+      "dimensions": {
+        "Mini Perfect Pot": "16.9\"W x 8.5\"D x 6.77\"H",
+        "Mini Always Pot": "16.9\"W x 8.5\"D x 4.76\"H",
+        "Perfect Pot": "13.8\"W x 11\"D x 8.5\"H",
+        "Always Pan": "19.9\"W x 10.5\"D x 5.7\"H"
+      },
+      "rating": null,
+      "reviewCount": null,
+      "salePriceSeen": {
+        "price": 315.0,
+        "label": "Sale",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "ninja-luxe-cafe-mini",
+      "store": "crate-and-barrel",
+      "sku": "587330",
+      "name": "Ninja Luxe Cafe Mini Plus Espresso Machine, Midnight Mocha",
+      "price": 499.95,
+      "regularPrice": null,
+      "priceLabel": null,
+      "quantityRequested": 1,
+      "quantityPurchased": 0,
+      "stock": "In stock. Ready to ship.",
+      "productUrl": "https://www.crateandbarrel.com/ninja-luxe-cafe-mini-plus-autofroth-espresso-machine-in-midnight-mocha/s587330",
+      "registryUrl": "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+      "image": null,
+      "blurb": "A compact Ninja machine that grinds, brews espresso or drip coffee, and froths milk automatically.",
+      "specs": {},
+      "matchConfidence": "high",
+      "note": "Built-in grinder, scale and auto frother per SharkNinja (model ES351), not C&B. Photo still needed: the C&B page is not archived and the image is not on Amazon in Midnight Mocha. Save it manually as /images/registry/crate-and-barrel/ninja-luxe-cafe-mini.jpg.",
+      "salePriceSeen": {
+        "price": 419.95,
+        "label": "Sale",
+        "date": "2026-11-28"
+      }
+    }
+  ],
+  "pricesCheckedAt": "2026-11-28",
+  "pricesNote": "C&B cannot be fetched live (Akamai bot challenge). Prices are the registry-screenshot prices from 2026-11-28 with temporary Sale and Clearance prices replaced by the regular price; Set Savings and Special prices are permanent and kept. The sale seen is kept in salePriceSeen."
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" fill="none" stroke="#1f2a22">
+  <!-- Card frame in forest ink, for border-image: slice 20 (no fill, so the paper shows).
+       Outer rule, finer inner rule, notched corners. -->
+  <g opacity=".7">
+    <path d="M14 .5H46M14 59.5H46M.5 14V46M59.5 14V46"/>
+    <path d="M14 .5A13.5 13.5 0 0 1 .5 14M46 .5A13.5 13.5 0 0 0 59.5 14M14 59.5A13.5 13.5 0 0 0 .5 46M46 59.5A13.5 13.5 0 0 1 59.5 46"/>
+  </g>
+  <g stroke-width=".7" opacity=".45">
+    <path d="M18 5.5H42M18 54.5H42M5.5 18V42M54.5 18V42"/>
+    <path d="M18 5.5A12.5 12.5 0 0 1 5.5 18M42 5.5A12.5 12.5 0 0 0 54.5 18M18 54.5A12.5 12.5 0 0 0 5.5 42M42 54.5A12.5 12.5 0 0 1 54.5 42"/>
+  </g>
+</svg>

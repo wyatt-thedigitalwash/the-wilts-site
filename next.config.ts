@@ -8,6 +8,11 @@ const nextConfig: NextConfig = {
     // every photo to 75.
     qualities: [75, 85],
   },
+  // Short address for the QR code on the printed save the dates. Temporary
+  // (307) on purpose, so the target can change without a reprint.
+  async redirects() {
+    return [{ source: "/std", destination: "/save-the-date", permanent: false }];
+  },
   async headers() {
     return [
       {

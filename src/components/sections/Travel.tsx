@@ -1,13 +1,11 @@
 import Image from "next/image";
 
 import Section from "@/components/Section";
-import { SITE, TRAVEL } from "@/lib/constants";
+import { HOTELS, SITE, TRAVEL } from "@/lib/constants";
 
 /**
- * Thin on purpose for now. Hotel blocks are not booked, so this is an address, a
- * map link, and an honest line about what is coming. It grows later without
- * anyone noticing it was ever thin, which is the main argument for it being a
- * section rather than its own page.
+ * The venue address, a map link, and the couple's hotel blocks (HOTELS in
+ * constants).
  *
  * The visual is a photo on a photo: the pavilion at full width with the entrance
  * sign centred on top of it, matted in cream so it reads as a mounted print
@@ -71,14 +69,33 @@ export default function Travel() {
             href={TRAVEL.mapHref}
             target="_blank"
             rel="noopener noreferrer"
-            className="font-display mt-8 inline-block border-b border-current/40 pb-1 text-[11px] font-light uppercase tracking-[0.25em] transition-opacity hover:opacity-70"
+            className="font-display mt-8 inline-block border-b border-current/40 pb-1 text-[11px] font-light uppercase tracking-[0.25em] transition-[opacity,border-color] hover:border-current hover:opacity-70"
           >
             Open in maps
           </a>
 
-          <p className="font-display mt-12 max-w-md text-base font-light leading-relaxed opacity-70 lg:mx-auto">
-            {TRAVEL.note}
-          </p>
+          <h3 className="font-display mt-14 text-[11px] font-normal uppercase tracking-[0.2em] opacity-75">
+            Where to stay
+          </h3>
+          <ul className="mt-6 space-y-6 lg:mx-auto lg:max-w-md">
+            {HOTELS.map((hotel) => (
+              <li key={hotel.href}>
+                <p className="font-display text-lg font-light leading-snug">{hotel.name}</p>
+                <p className="font-display mt-1 text-sm font-normal opacity-75">
+                  {[hotel.area, hotel.detail].filter(Boolean).join(". ")}
+                </p>
+                <a
+                  href={hotel.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-display mt-3 inline-block border-b border-current/40 pb-1 text-[11px] font-light uppercase tracking-[0.25em] transition-[opacity,border-color] hover:border-current hover:opacity-70"
+                >
+                  Book a room
+                  <span className="sr-only"> at {hotel.name} (opens in a new tab)</span>
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </Section>

@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 import Section from "@/components/Section";
-import { SITE } from "@/lib/constants";
+import { RSVP_OPEN, SITE } from "@/lib/constants";
 
 /**
  * The bottom of the arc and the one thing on the page that has to convert.
@@ -23,15 +23,19 @@ export default function RsvpCta() {
           Join Us
         </h2>
 
+        {/* While RSVPs are closed, the ask is for a mailing address so the
+            formal invitation reaches everyone. DRAFT copy. */}
         <p className="font-display mt-10 text-base font-light leading-relaxed opacity-75 sm:text-lg">
-          Please respond by {SITE.rsvpDeadline}.
+          {RSVP_OPEN
+            ? `Please respond by ${SITE.rsvpDeadline}.`
+            : "Formal invitations are on their way. Send us your address so yours finds you."}
         </p>
 
         <Link
-          href="/rsvp"
-          className="font-display mt-12 inline-block border border-current/40 px-14 py-5 text-[11px] font-light uppercase tracking-[0.3em] transition-colors hover:border-current focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
+          href={RSVP_OPEN ? "/rsvp" : "/save-the-date"}
+          className="font-display mt-12 inline-block border border-current/40 px-14 py-5 text-[11px] font-light uppercase tracking-[0.3em] btn-outline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
         >
-          RSVP
+          {RSVP_OPEN ? "RSVP" : "Save the date"}
         </Link>
       </div>
     </Section>

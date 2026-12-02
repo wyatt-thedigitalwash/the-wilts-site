@@ -1,5 +1,7 @@
 import { SECTION_LINKS, SITE } from "@/lib/constants";
 
+import Crest from "./Crest";
+
 /**
  * Always dark, on every page, so the site closes on a consistent foot.
  *
@@ -14,9 +16,10 @@ export default function Footer() {
       className="px-6 py-20 sm:px-10"
     >
       <div className="mx-auto max-w-5xl text-center">
-        <div className="font-script text-4xl opacity-80 sm:text-5xl">
-          {SITE.name}
-        </div>
+        <Crest
+          label={SITE.name}
+          className="mx-auto h-44 w-44 bg-current opacity-85 sm:h-52 sm:w-52"
+        />
 
         <nav aria-label="Sections" className="mt-12">
           <ul className="flex flex-wrap items-center justify-center gap-x-8 gap-y-4">

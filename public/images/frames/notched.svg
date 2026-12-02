@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60" fill="none" stroke="#aaac97">
+  <!-- Engraved card frame, used with border-image: slice 20 fill. A white card with
+       notched corners, an outer rule and a finer inner rule. The 20px corners stay
+       fixed; the edges between them stretch. -->
+  <path fill="#fff" stroke="none" d="M14 0H46A14 14 0 0 0 60 14V46A14 14 0 0 0 46 60H14A14 14 0 0 0 0 46V14A14 14 0 0 0 14 0Z"/>
+  <path d="M14 .5H46M14 59.5H46M.5 14V46M59.5 14V46"/>
+  <path d="M14 .5A13.5 13.5 0 0 1 .5 14M46 .5A13.5 13.5 0 0 0 59.5 14M14 59.5A13.5 13.5 0 0 0 .5 46M46 59.5A13.5 13.5 0 0 1 59.5 46"/>
+  <g stroke-width=".8" opacity=".75">
+    <path d="M18 6.5H42M18 53.5H42M6.5 18V42M53.5 18V42"/>
+    <path d="M18 6.5A11.5 11.5 0 0 1 6.5 18M42 6.5A11.5 11.5 0 0 0 53.5 18M18 53.5A11.5 11.5 0 0 0 6.5 42M42 53.5A11.5 11.5 0 0 1 53.5 42"/>
+  </g>
+</svg>

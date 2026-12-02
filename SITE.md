@@ -82,13 +82,48 @@ and selected per section with `data-bg`.
 | Surface | Background | Ink       | Accent    |
 |---------|------------|-----------|-----------|
 | light   | `#F7F4EF`  | `#1C2118` | `#9A8556` |
-| dark    | `#15120E`  | `#EDE8E0` | `#D9B778` |
+| dark    | `#2B2F25`  | `#EDE8E0` | `#D9B778` |
 | accent  | `#EBDCC8`  | `#3A2A1C` | `#8C6A38` |
 
 `accent` is defined but not used by any section yet. Supporting: deep foliage
 green `#2F3A2C`, pulled from the engagement photos, for rules and borders.
 
 NOT contrast-audited yet. Do this before launch.
+
+### Linen and toile (added 2026-12-01, at the client's request)
+Cream surfaces are printed on linen: a fine weave tile
+(`public/images/backdrop/linen.webp`) multiplied over `--c-paper`, which is set
+so the result averages out to `--c-light`. Every `data-bg="light"` section gets
+it from globals.css.
+
+Sections can also carry an engraved botanical toile in sage (`--c-toile`,
+`#aaac97`) through Section's `backdrop` prop: `wash`, `margins`, `frame` or
+`band` (see `src/components/Backdrop.tsx`). The toile is an original seamless
+tile composed from public-domain engravings (credits in
+`tools/design-eval/backdrop/toile/CREDITS.md`), modeled on a reference
+wallpaper the client supplied, which is measured but never copied. Engraved
+botanicals are a deliberate exception to the "stock florals" anti-pattern
+below: one ink, line work, no watercolor. Harness, rebuild steps and scores:
+`tools/design-eval/backdrop/README.md`.
+
+Placement, decided 2026-12-01: a continuous page wash (`<main data-wash>`) on
+the home, Wedding Party and Registry pages. It is drawn once per page, not per
+section, so the pattern runs unbroken across section joins; cream sections
+turn transparent over it, while the hero photo and dark sections cover it.
+Faint down the middle (14% on desktop, 24% on phones) and stronger toward the
+sides. Every section passes the harness readability gate (WCAG contrast with
+at least 1.7x headroom). The per-section variants stay available.
+
+White cards (`WHITE_CARD` in `src/components/card.ts`: double hairline) hold
+the registry stores, the RSVP forms and the home FAQ. Engraved sprays break
+out of their corners (`src/components/CardSprays.tsx`, five pieces in
+`public/images/sprays/`, cut from the same public-domain plates). Registry:
+a rose top left of Crate and Barrel and leaves bottom right of Amazon only.
+FAQ and RSVP: rose spray top left, rose bloom bottom right.
+
+The Wedding Party program is the one formal card (`EngravedCard.tsx`):
+notched-corner double frame (`public/images/frames/notched.svg` via
+border-image) with the crest in a white medallion on the top edge.
 
 ### Section spacing rule
 `globals.css` implements the rule from CLAUDE.md against these three surface
@@ -111,7 +146,19 @@ Fonts are registered in `src/lib/fonts.ts` and exposed as Tailwind theme vars in
 them now. They are still on disk if the direction changes.
 
 ## Logo
-Wordmark only, no logo file. The hero renders a staggered lockup: "The" in
+Crest: the couple's own mark, a script "W" in a floral frame with two swallows.
+Redrawn 2026-12-01 as clean vector line art from their higher resolution
+stamp: `public/images/wilts-crest-v2.svg` (full color) and
+`public/images/wilts-crest-v2-mono.svg` (one color). The W is traced to within
+1.3% of the original; the frame is made exactly mirror symmetric. The site
+uses the one-color file as a CSS mask (`src/components/Crest.tsx`) so it takes
+the ink of whatever it sits on: centered in the desktop header with the nav
+split two and two around it, on the left on phones (white over photos), and
+in place of the script "The Wilts" at the top of the footer. Harness and
+rebuild steps: `tools/design-eval/crest/README.md`. The first trace
+(`wilts-crest.svg`, `wilts-crest-mono.svg`) is no longer used.
+
+Wordmark: the hero renders a staggered lockup: "The" in
 Parisienne hangs up and to the left, slightly rotated, overlapping "Wilts" in
 Jost Light, uppercase and letterspaced. Modeled on a "White Wedding" style
 script-over-caps lockup. See `src/components/Hero.tsx`.
@@ -124,18 +171,63 @@ The site is a one-pager. Schedule, Travel, Wedding Party and FAQ are SECTIONS on
 a one-pager suits guests on phones. See Visual Direction.
 
 - [x] `/` Home, nine sections built. All images are real.
-- [ ] `/rsvp/[token]` RSVP form. Its own route on purpose: it is what gets texted
-      out, it is a stateful form, and guests return to it directly.
-      A stub `/rsvp` exists now so the nav does not 404.
+- [x] `/rsvp` and `/rsvp/[token]` RSVP, built 2026-12-01 with SAMPLE households
+      (`src/lib/rsvp/sample-guests.json`, made-up people) until the real guest
+      list arrives. `/rsvp/[token]` is the texted link: greets the household,
+      one form for everyone, plus one only if allowed, dietary per person,
+      song and note, then a summary with "Change our reply" until Sept 1.
+      `/rsvp` is the lost-link fallback: exact first (or nickname) and last
+      name, rate limited, "Found you" beat, no autocomplete. Replies are
+      append only. Storage: Supabase (see Integrations), else `.data/`
+      locally; off in production without Supabase.
+      DRAFT copy on the confirmation. Still to do: guest list import into
+      `rsvp_parties`, Resend confirmation email.
+- [x] `/wedding-party` Wedding party, its own page at the client's request.
+      Set as a printed program: honor attendants in a row, then "Standing with
+      Olivia" and "Standing with Tucker" columns, one photo, RSVP call to action.
+- [x] `/registry` Two cards linking out to the Crate and Barrel and Amazon
+      registries. See Registry below.
+- [x] `/save-the-date` (and `/std`, a 307 redirect for the printed QR code)
+      Full screen, no site header or footer. Redesigned 2026-12-01 from the
+      couple's felt-envelope reference, in Forest green instead of red:
+      phones get the back of the envelope edge to edge (four felt flaps in an
+      X, "You've got mail from Olivia & Tucker" on the top flap, "Tap to
+      open" on the bottom); desktop gets a landscape envelope on the linen and
+      toile page. One tap: the forest wax seal (their W, `WaxSeal.tsx`) presses
+      and cracks in two, each half riding out on its flap, the four flaps
+      fold away, and the card settles (about 2 seconds, skipped for reduced
+      motion). The card (`StdCard.tsx`): 5x7 cotton white, forest ink,
+      engraved notched double frame, crest, script and spaced capitals. Then
+      the address form (compact: names, street and apt, city, state and ZIP
+      share rows, and the note grows from one line, so the whole card fits
+      on one screen down to a 375x667 phone) and a thank you with the day, both hotels and both
+      registries. Card is landscape on desktop (to match the envelope),
+      portrait on phones, and both are one centered stack: crest, "Save the
+      Date", OLIVIA & TUCKER, then the date and place as one small block of
+      spaced caps (OCTOBER 1, 2027 / THE DARBY HOUSE, GALLOWAY, OHIO; three
+      lines on phones), then "Formal invitation to follow" in script. The
+      desktop envelope is lined in cream toile.
+      Addresses: Supabase table `save_the_date_addresses`, else
+      `.data/save-the-date.json` locally; off in production without
+      Supabase. Harnesses: `tools/design-eval/save-the-date/` (look 74.8,
+      flow 97/97). Form and thank you copy is DRAFT.
 - [ ] `/admin` Private dashboard, behind real auth, not in nav.
 - [ ] `/gallery` The Gallery section was REMOVED from the home page. Photos and
       alt text are kept as `GALLERY` in `src/lib/constants.ts`.
 
 ### Nav
-The existing two-item header nav is correct for a one-pager and needs no change
-in shape: Details anchors down the page, RSVP is the one real route. Update the
-hrefs in `src/lib/constants.ts` from `/details` and `/rsvp` to an anchor and the
-token route.
+Four items: Details (anchor on `/`), Wedding Party, Registry, RSVP.
+- From 768px: split two and two around the centered crest. 768 to 1023px uses
+  the short label "Party".
+- Below 768px: crest on the left, a Menu button on the right. It opens a
+  full-screen dark menu (`src/components/MobileMenu.tsx`, a native dialog) with
+  the four links large and the date and venue at the bottom. Decided 2026-12-01
+  after one-row and two-row phone layouts were tried: four labels plus the crest
+  do not fit one phone row at a size that reads well.
+- The bar is clear over the hero photo for the first 120px of scrolling, then
+  fades to the surface beneath it. All states crossfade together.
+
+The footer links to every home section as `/#id` so they work from any page.
 
 Add a footer with anchor links to every section for anyone who wants to jump.
 
@@ -207,13 +299,29 @@ Copy supplied by client, use close to verbatim:
 - Is there parking? Yes, plenty. Do not leave vehicles overnight.
 
 ### Registry
-REMOVED from the page. Content kept as `REGISTRIES` in `src/lib/constants.ts` in
-case it comes back.
-- Crate and Barrel (link TBD)
-- Amazon (link TBD)
+- Crate and Barrel: https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171
+- Amazon: https://www.amazon.com/wedding/guest-view/2RP0PS3JDYSGH (includes the
+  $1,000 Honeymoon Fund)
+
+Lives at `/registry` as two cards that link out to the stores (`REGISTRIES` in
+`src/lib/constants.ts`). Decided 2026-12-01: the site keeps no item list of its
+own. A merged, filterable list with "I bought this" claims was built and then
+dropped, because Crate and Barrel blocks automated reads (Akamai bot
+challenge), so purchases and newly added items could never sync from it. The
+stores already track what has been bought, so linking out is always accurate
+and needs no upkeep. The card blurbs are DRAFT copy.
 
 ### Travel
-- Hotel blocks and recommendations TBD
+Hotel blocks (`HOTELS` in `src/lib/constants.ts`), shown on Travel and after
+the save the date:
+- Fairfield by Marriott Inn & Suites Columbus Hilliard, Hilliard, Ohio.
+  "Wellman-Wilt Wedding" block, $189 a night (read from Marriott 2026-12-01).
+- Hilton, "Wellman-Wilt Wedding" block. THE LINK RETURNED HILTON'S 404 PAGE
+  on 2026-12-01 and the hotel name could not be read. Confirm with the couple.
+
+RSVPs are CLOSED until the formal invitations (`RSVP_OPEN = false` in
+constants): /rsvp explains and links to the save the date, the RSVP call to
+action asks for an address instead, and the RSVP actions refuse requests.
 
 ## RSVP System
 
@@ -268,7 +376,39 @@ playlist, who has not responded, CSV import and export.
 - [ ] Photographer credit: unknown
 
 ### Integrations
-- [ ] Database for RSVP: not chosen
+- [x] Database: Supabase, org "The Wilts" (Free plan), project
+      `the-wilts` (ref pykmxxljzptfjvgmoezw), region us-east-2 (Ohio).
+      Schema in `supabase/migrations/0001_init.sql`: save_the_date_addresses,
+      rsvp_parties, rsvp_replies, rsvp_lookups. RLS on, no policies, anon and
+      authenticated revoked: only the server (secret key) touches data.
+      Env (.env.local locally, Vercel env for production):
+      NEXT_PUBLIC_SUPABASE_URL, NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY,
+      SUPABASE_SECRET_KEY (server only), SUPABASE_DB_PASSWORD (not used by
+      the app), DASHBOARD_USERS (comma separated usernames), CRON_SECRET, and later
+      RESEND_API_KEY, RESEND_FROM, BACKUP_EMAIL.
+      Free plan: the project pauses after about a week without traffic.
+      The flow harness deletes its own "Harness Tester" rows.
+- [x] Couple's dashboard `/dashboard` (noindex, robots disallowed): username
+      and password (Supabase Auth email+password under the hood: each
+      username maps to <name>@dashboard.thewilts.invalid, no email is ever
+      sent). Sign ups off; only DASHBOARD_USERS (olivia, tucker, wyatt) get
+      in, checked on every page, action and the CSV route. Password for all
+      three is the date, per Wyatt (see .data/dashboard-logins.txt); the
+      project's minimum password length was lowered to 8 for it. Phone and
+      email codes were dropped (texting needs paid Twilio). Save the dates
+      tab (search, "sent again" and "shared address" flags, CSV of the
+      newest entry per person) and RSVPs tab.
+- [x] Keep-alive: Vercel Cron (vercel.json, daily 14:00 UTC) calls
+      `/api/keep-alive`, which runs one tiny read so the free Supabase
+      project never sits idle long enough to pause. Needs CRON_SECRET in the
+      Vercel env (the route answers 404 without it).
+- [x] Outage handling: if Supabase is unreachable, the save the date and
+      RSVP forms keep what the guest typed and say "We couldn't save that
+      just now. Please try again in a few minutes." (about 7 seconds in
+      testing, while the client retries); the RSVP page and the dashboard
+      show a plain message instead of the error page. A copy of the
+      submission is emailed via `lib/backup.ts` once RESEND_API_KEY,
+      RESEND_FROM and BACKUP_EMAIL are set.
 - [ ] Resend domain verified: no
 - [ ] Google Analytics: N/A for now
 - [ ] Admin auth: not chosen
@@ -282,7 +422,7 @@ playlist, who has not responded, CSV import and export.
   (`OPENING_WORDS` in `src/lib/constants.ts`.)
 - `/rsvp` is a STUB page so the nav does not 404. Real flow is blocked on the
   guest list and a database choice.
-- Hotel blocks not yet booked, Travel section says so honestly.
+- Hilton room block link is broken (404) and its hotel name is unknown.
 - Palette has not been contrast-audited. Do this before launch.
 
 ### Spellings to confirm
@@ -302,3 +442,12 @@ playlist, who has not responded, CSV import and export.
 ## Notes
 Client is building this for two close friends. Photo library is large, so lean
 heavily on images throughout and keep copy short.
+
+## Interaction
+
+Everything pressable shows it on hover (pointer devices only):
+- Solid dark buttons: `btn-solid` (a lighter step, a 1px lift, a shadow).
+- Outlined buttons: `btn-outline` (full hairline, a wash of the text color, a 1px lift).
+- Text links and nav: fade to 70%, underlines go full strength.
+- The sealed envelope on desktop lifts slightly (on an inner layer, so the hover never flickers).
+- Every enabled button gets the pointer cursor (Tailwind v4 resets it to the arrow); disabled ones show not-allowed.

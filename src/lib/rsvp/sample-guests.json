@@ -1,0 +1,36 @@
+{
+  "_note": "SAMPLE households for building and testing the RSVP flow. These people are made up. Replace with the real list via scripts/import-guests.mjs. Never used in production.",
+  "parties": [
+    {
+      "token": "hartley-7q2m",
+      "name": "The Hartley family",
+      "plusOne": false,
+      "guests": [
+        { "id": "g-hartley-margaret", "first": "Margaret", "last": "Hartley", "nicknames": ["Maggie", "Meg"] },
+        { "id": "g-hartley-david", "first": "David", "last": "Hartley", "nicknames": ["Dave"] }
+      ]
+    },
+    {
+      "token": "ellis-4k8w",
+      "name": "Jordan Ellis",
+      "plusOne": true,
+      "guests": [{ "id": "g-ellis-jordan", "first": "Jordan", "last": "Ellis" }]
+    },
+    {
+      "token": "okafor-9p3t",
+      "name": "The Okafor family",
+      "plusOne": false,
+      "guests": [
+        { "id": "g-okafor-grace", "first": "Grace", "last": "Okafor" },
+        { "id": "g-okafor-daniel", "first": "Daniel", "last": "Okafor", "nicknames": ["Dan", "Danny"] },
+        { "id": "g-okafor-ruth", "first": "Ruth", "last": "Okafor" }
+      ]
+    },
+    {
+      "token": "rivera-2n6v",
+      "name": "Sam Rivera",
+      "plusOne": false,
+      "guests": [{ "id": "g-rivera-sam", "first": "Samantha", "last": "Rivera", "nicknames": ["Sam"] }]
+    }
+  ]
+}

@@ -11,9 +11,20 @@
     warm sand section but is not used yet.
   */
   --c-light: #f7f4ef;
-  --c-dark: #15120e;
+  --c-dark: #2b2f25; /* Le Creuset "thyme", from their registry */
   --c-accent: #ebdcc8;
   --c-foliage: #2f3a2c;
+
+  /*
+    Paper and toile. Cream surfaces are printed on linen: --c-paper is the
+    cream before the weave is multiplied over it, set so the result averages
+    out to --c-light. --c-toile is the sage ink of the engraved botanical
+    pattern (see Backdrop.tsx), measured against the reference wallpaper.
+  */
+  --c-paper: #fffcf7;
+  --c-toile: #aaac97;
+  --toile-size: 640px;
+  --linen-size: 256px;
 }
 
 @theme inline {
@@ -57,6 +68,162 @@ body {
   color: var(--ink);
 }
 
+/* Linen weave on every cream section. */
+[data-bg="light"]:not(header) {
+  background-color: var(--c-paper);
+  background-image: url("/images/backdrop/linen.webp");
+  background-size: var(--linen-size);
+  background-blend-mode: multiply;
+}
+
+/* Under a toile backdrop the weave is drawn above the ink instead (see
+   .backdrop-linen), so it is not doubled. */
+[data-bg="light"][data-backdrop] {
+  background-image: none;
+}
+
+.backdrop-ink,
+.backdrop-linen {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/*
+  The toile is a mask over the ink color, intersected with two more masks:
+  --reveal decides where the pattern shows, and --edges fades it out at the
+  top and bottom of the section so it never stops in a hard line against the
+  next section.
+*/
+.backdrop-ink {
+  --edges: linear-gradient(180deg, transparent 0, #000 72px, #000 calc(100% - 72px), transparent 100%);
+  background-color: var(--c-toile);
+  -webkit-mask-image: url("/images/backdrop/toile.webp"), var(--reveal), var(--edges);
+  mask-image: url("/images/backdrop/toile.webp"), var(--reveal), var(--edges);
+  -webkit-mask-size: var(--toile-size), 100% 100%, 100% 100%;
+  mask-size: var(--toile-size), 100% 100%, 100% 100%;
+  -webkit-mask-repeat: repeat, no-repeat, no-repeat;
+  mask-repeat: repeat, no-repeat, no-repeat;
+  -webkit-mask-composite: source-in, source-in;
+  mask-composite: intersect, intersect;
+}
+
+.backdrop-linen {
+  background-image: url("/images/backdrop/linen.webp");
+  background-size: var(--linen-size);
+  mix-blend-mode: multiply;
+}
+
+/* Faint all over, clearing toward the middle where the text sits. For a
+   single section; whole pages use main[data-wash] below. */
+.backdrop-wash {
+  --reveal: radial-gradient(ellipse 75% 65% at 50% 50%, rgb(0 0 0 / 0) 35%, rgb(0 0 0 / 0.5) 100%);
+}
+
+/*
+  Page wash: one continuous toile behind every cream section on the page.
+  Drawn once on <main> rather than per section, so the pattern runs
+  unbroken from section to section with no seams at the joins. The cream
+  sections turn transparent to show it; photo and dark sections stay opaque
+  and cover it. Faint down the middle where text sits, a little stronger
+  toward the sides.
+*/
+main[data-wash] {
+  position: relative;
+  isolation: isolate;
+  background-color: var(--c-paper);
+}
+main[data-wash] > [data-bg="light"]:not([data-photo]) {
+  background: transparent;
+}
+main[data-wash]::before,
+main[data-wash]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+main[data-wash]::before {
+  --reveal: linear-gradient(90deg, rgb(0 0 0 / 0.42), rgb(0 0 0 / 0.24) 30%, rgb(0 0 0 / 0.24) 70%, rgb(0 0 0 / 0.42));
+  background-color: var(--c-toile);
+  -webkit-mask-image: url("/images/backdrop/toile.webp"), var(--reveal);
+  mask-image: url("/images/backdrop/toile.webp"), var(--reveal);
+  -webkit-mask-size: var(--toile-size), 100% 100%;
+  mask-size: var(--toile-size), 100% 100%;
+  -webkit-mask-repeat: repeat, no-repeat;
+  mask-repeat: repeat, no-repeat;
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+}
+@media (min-width: 768px) {
+  main[data-wash]::before {
+    --reveal: linear-gradient(90deg, rgb(0 0 0 / 0.55), rgb(0 0 0 / 0.14) 28%, rgb(0 0 0 / 0.14) 72%, rgb(0 0 0 / 0.55));
+  }
+}
+/* Linen over the ink, so the weave shows through the printed lines. */
+main[data-wash]::after {
+  background-image: url("/images/backdrop/linen.webp");
+  background-size: var(--linen-size);
+  mix-blend-mode: multiply;
+}
+
+/* Side gutters on wide screens; a strip along the top and bottom on phones,
+   where there are no gutters (those strips fade in from the edge instead). */
+.backdrop-margins {
+  --reveal: linear-gradient(180deg, transparent 0, #000 40px, transparent 150px, transparent calc(100% - 150px), #000 calc(100% - 40px), transparent 100%);
+  --edges: linear-gradient(#000, #000);
+}
+@media (min-width: 768px) {
+  .backdrop-margins {
+    --reveal: linear-gradient(90deg, #000 0, #000 7%, transparent 26%, transparent 74%, #000 93%, #000 100%);
+    --edges: linear-gradient(180deg, transparent 0, #000 72px, #000 calc(100% - 72px), transparent 100%);
+  }
+}
+
+/* Full strength around the edges, clear in the middle. */
+.backdrop-frame {
+  --reveal: radial-gradient(ellipse 72% 70% at 50% 50%, transparent 55%, #000 100%);
+}
+
+/* Edge to edge. The shared edge fade eases the strip in and out. */
+.backdrop-band {
+  --reveal: linear-gradient(#000, #000);
+}
+
+/* Botanical sprays on white cards (CardSprays.tsx). */
+.card-spray {
+  position: absolute;
+  z-index: 1;
+  width: clamp(84px, 9vw, 120px);
+  height: clamp(84px, 9vw, 120px);
+  background-color: var(--c-toile);
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+/* Sprays and other ornaments may hang past a card's edge; never let them
+   widen the page on a phone. */
+main[data-wash] {
+  overflow-x: clip;
+}
+
+/* Full-screen pages (the save the date) hide the site header and footer. */
+body:has(main[data-immersive]) > header,
+body:has(main[data-immersive]) > footer {
+  display: none;
+}
+
+@keyframes std-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+@keyframes std-rise {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: none; }
+}
+
 /* The fixed header paints its own translucent surface, so it must not take the
    flat background-color the rule above applies. */
 header[data-bg] {
@@ -95,5 +262,66 @@ html {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+}
+
+/* Lock page scrolling behind an open modal dialog (the phone menu). */
+html:has(dialog[open]:modal) {
+  overflow: hidden;
+}
+
+/* Pressable things look pressable. Tailwind v4 gives buttons the arrow
+   cursor, so every enabled button (and the labels that act as buttons)
+   gets the pointer back; disabled ones say so. */
+@layer base {
+  button:not(:disabled),
+  [role="button"],
+  summary,
+  select,
+  label:has(> input[type="radio"]),
+  label:has(> input[type="checkbox"]) {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+}
+
+/* Solid buttons: lighten a step and lift on hover, settle when pressed.
+   The light is laid over the fill, so it works on any dark button color. */
+@utility btn-solid {
+  transition:
+    background-image 200ms ease,
+    box-shadow 200ms ease,
+    transform 200ms ease;
+  @media (hover: hover) {
+    &:hover:not(:disabled) {
+      background-image: linear-gradient(rgb(255 255 255 / 0.12), rgb(255 255 255 / 0.12));
+      box-shadow: 0 10px 22px -10px rgb(0 0 0 / 0.5);
+      transform: translateY(-1px);
+    }
+  }
+  &:active:not(:disabled) {
+    transform: translateY(0);
+    box-shadow: none;
+  }
+}
+
+/* Outlined buttons: the hairline goes full strength and the inside takes a
+   wash of the text color, on light or dark sections alike. */
+@utility btn-outline {
+  transition:
+    border-color 200ms ease,
+    background-color 200ms ease,
+    transform 200ms ease;
+  @media (hover: hover) {
+    &:hover {
+      border-color: currentColor;
+      background-color: color-mix(in oklab, currentColor 9%, transparent);
+      transform: translateY(-1px);
+    }
+  }
+  &:active {
+    transform: translateY(0);
   }
 }

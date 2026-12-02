@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local registry claim store (dev only)
+/.data/
+
+# design-eval: the toile reference is a commercial wallpaper, kept out of git
+/tools/design-eval/backdrop/reference/
+/tools/design-eval/**/out/
+/tools/design-eval/save-the-date/reference/
+/tools/design-eval/crest/reference/

@@ -22,14 +22,13 @@ export const metadata: Metadata = {
  */
 export default function Home() {
   return (
-    <main className="flex flex-1 flex-col">
+    <main data-wash className="flex flex-1 flex-col">
       <Hero />
       <Opening />
       <Essentials />
       <Schedule />
-      {/* Wedding Party is temporarily hidden. The section is built and ready in
-          components/sections/WeddingParty.tsx; drop it back in here and restore
-          its footer anchor in constants.ts to bring it back. */}
+      {/* The wedding party and the registry have their own pages,
+          /wedding-party and /registry, linked from the header and footer. */}
       <Travel />
       <Faq />
       <RsvpCta />

@@ -13,7 +13,7 @@ export default function Error({ reset }: { error: Error & { digest?: string }; r
         <button
           type="button"
           onClick={reset}
-          className="border border-current px-6 py-3 text-sm font-medium uppercase tracking-wide transition-opacity hover:opacity-70"
+          className="border border-current px-6 py-3 text-sm font-medium uppercase tracking-wide btn-outline"
         >
           Try Again
         </button>

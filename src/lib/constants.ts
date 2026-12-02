@@ -17,22 +17,28 @@ export const SITE = {
   rsvpDeadline: "September 1st, 2027",
 } as const;
 
-/** Primary nav. Details anchors down the page, RSVP is the one real route. */
+/**
+ * Primary nav. Details anchors down the home page; the rest are routes.
+ * `short` is the phone label, where four full labels will not fit on one line.
+ */
 export const NAV = [
-  { label: "Details", href: "/#details" },
-  { label: "RSVP", href: "/rsvp" },
+  { label: "Details", short: "Details", href: "/#details" },
+  { label: "Wedding Party", short: "Party", href: "/wedding-party" },
+  { label: "Registry", short: "Registry", href: "/registry" },
+  { label: "RSVP", short: "RSVP", href: "/rsvp" },
 ] as const;
 
 /**
- * Anchor links for the footer, one per section currently on the page.
- * Wedding Party is temporarily hidden, so its `#party` anchor is out too.
- * Restore `{ label: "Wedding Party", href: "#party" }` when the section returns.
+ * Footer links. Home page anchors are written as "/#id" so they work from every
+ * page, not only from the home page itself.
  */
 export const SECTION_LINKS = [
-  { label: "Details", href: "#details" },
-  { label: "Schedule", href: "#schedule" },
-  { label: "Travel", href: "#travel" },
-  { label: "Questions", href: "#faq" },
+  { label: "Details", href: "/#details" },
+  { label: "Schedule", href: "/#schedule" },
+  { label: "Travel", href: "/#travel" },
+  { label: "Questions", href: "/#faq" },
+  { label: "Wedding Party", href: "/wedding-party" },
+  { label: "Registry", href: "/registry" },
 ] as const;
 
 // DRAFT: written by me, not the couple. Needs their voice and their approval.
@@ -149,20 +155,58 @@ export const FAQS = [
   },
 ] as const;
 
-// NOT CURRENTLY SHOWN. The Registry section was removed from the page. Kept here
-// because it is real client-supplied content, so it is one import away if the
-// section comes back. Neither registry has been created yet either.
+/**
+ * The couple's two registries, shown on /registry as links out. The stores
+ * track what has been bought, so the site keeps no item list of its own.
+ */
+// DRAFT: blurbs written by me, not the couple. Needs their approval.
 export const REGISTRIES = [
-  { name: "Crate and Barrel", href: null, note: "Coming soon" },
-  { name: "Amazon", href: null, note: "Coming soon" },
+  {
+    name: "Crate & Barrel",
+    blurb: "For the kitchen, the table and the home. Gift cards are welcome too.",
+    href: "https://www.crateandbarrel.com/gift-registry/olivia-wellman-and-tucker-wilt/r7619171",
+  },
+  {
+    name: "Amazon",
+    blurb: "Everyday favorites, plus a fund for our honeymoon.",
+    href: "https://www.amazon.com/wedding/guest-view/2RP0PS3JDYSGH",
+  },
 ] as const;
 
 // TBD: hotel blocks are not booked yet.
 export const TRAVEL = {
-  note: "Hotel blocks and recommendations are being arranged. We will post them here as soon as they are confirmed.",
   mapHref:
     "https://maps.google.com/?q=The+Darby+House+801+Darby+Creek+Dr+Galloway+OH+43119",
 } as const;
+
+/**
+ * Room blocks the couple set up, shown on Travel and after the save the date.
+ * Marriott details were read from its booking page on 2026-12-01.
+ * HILTON: the link returned Hilton's 404 page ("That page has checked out") on
+ * 2026-12-01, and its hotel name could not be read. Confirm both with the
+ * couple before launch.
+ */
+export const HOTELS = [
+  {
+    name: "Fairfield by Marriott Inn & Suites Columbus Hilliard",
+    area: "Hilliard, Ohio",
+    detail: "Wellman-Wilt Wedding block, $189 a night",
+    href: "https://app.marriott.com/resview2?id=1788766116052&key=GRP&app=resvlink",
+  },
+  {
+    name: "Hilton",
+    area: null,
+    detail: "Wellman-Wilt Wedding block",
+    href: "https://www.hilton.com/en/attend-my-event/wellmanwiltwedding-928/",
+  },
+] as const;
+
+/**
+ * RSVPs stay closed until the formal invitations go out. While false, /rsvp
+ * explains that and points to the save the date, the RSVP call to action asks
+ * for a mailing address instead, and the RSVP actions refuse every request.
+ */
+export const RSVP_OPEN = false;
 
 /**
  * NOT CURRENTLY SHOWN. The Gallery section was removed from the page. Kept here
