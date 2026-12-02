@@ -39,11 +39,27 @@ import WaxSeal from "./WaxSeal";
 /** Felt tones by flap, matched to the reference's flap-to-flap light steps. */
 const TONE = { top: "#212c24", left: "#263129", right: "#202c23", bottom: "#1f2a22", inside: "#121c14" };
 
-const FELT: CSSProperties = {
-  backgroundImage: "url(/images/paper/felt.webp)",
-  backgroundSize: "256px",
-  backgroundBlendMode: "overlay",
+/**
+ * Forest felt. The texture is pre-blended into the image (felt-forest.webp is
+ * felt.webp overlaid on #212c24) rather than blended live: Safari drops CSS
+ * blend modes inside 3D-transformed layers, which turned the envelope grey on
+ * iPhones. Each flap's small tone step is a flat tint laid over the felt.
+ */
+const SHADE: Record<keyof typeof TONE, string> = {
+  top: "transparent",
+  left: "rgb(255 255 255 / 0.023)",
+  right: "rgb(0 0 0 / 0.03)",
+  bottom: "rgb(0 0 0 / 0.055)",
+  inside: "rgb(0 0 0 / 0.45)",
 };
+const felt = (tone: keyof typeof TONE): CSSProperties => ({
+  backgroundColor: TONE[tone],
+  backgroundImage: `linear-gradient(${SHADE[tone]}, ${SHADE[tone]}), url(/images/paper/felt-forest.webp)`,
+  backgroundSize: "100% 100%, 256px",
+});
+
+/** Hide a face when it turns away. Safari still wants the prefixed property. */
+const FACE: CSSProperties = { backfaceVisibility: "hidden", WebkitBackfaceVisibility: "hidden" };
 
 /** Opening: when each flap starts after step 3, and how long it turns. */
 const STAGGER = { left: 0, right: 70, top: 140, bottom: 170 } as const;
@@ -209,13 +225,14 @@ export default function Envelope({
           >
             {/* Outside: felt, a lit fold edge, a shadow on what lies beneath. */}
             <div
-              className="absolute inset-0 [backface-visibility:hidden]"
+              className="absolute inset-0"
               style={{
+                ...FACE,
                 filter: "drop-shadow(0 2px 1.5px rgb(0 0 0 / 0.7)) drop-shadow(0 8px 16px rgb(0 0 0 / 0.4))",
                 visibility: dissolve ? "hidden" : "visible",
               }}
             >
-              <div className="absolute inset-0" style={{ ...FELT, backgroundColor: TONE[name], clipPath: `polygon(${f.poly})` }}>
+              <div className="absolute inset-0" style={{ ...felt(name), clipPath: `polygon(${f.poly})` }}>
                 <div className="absolute inset-0 bg-[linear-gradient(160deg,rgb(255_255_240/0.08),transparent_50%,rgb(0_0_0/0.2))]" />
                 {f.extra}
               </div>
@@ -227,8 +244,8 @@ export default function Envelope({
             {/* Only this flat face fades: fading the turned flap itself would
                 make the browser flatten it and redraw the outside. */}
             <div
-              className="absolute inset-0 [backface-visibility:hidden]"
-              style={{ transform: `rotate${f.axis}(180deg)`, opacity: dissolve ? 0 : 1, transition: instant ? "none" : MELT }}
+              className="absolute inset-0"
+              style={{ ...FACE, transform: `rotate${f.axis}(180deg)`, opacity: dissolve ? 0 : 1, transition: instant ? "none" : MELT }}
             >
               <div className="absolute inset-0" style={{ clipPath: `polygon(${f.mirror})` }}>
                 <Liner />
@@ -248,8 +265,9 @@ export default function Envelope({
       {(["left", "right"] as const).map((half) => (
         <div
           key={half}
-          className="pointer-events-none absolute inset-0 z-[5] [backface-visibility:hidden]"
+          className="pointer-events-none absolute inset-0 z-[5]"
           style={{
+            ...FACE,
             transform: turnOf(half),
             transformOrigin: FLAPS[half].origin,
             transition: motion(half),
