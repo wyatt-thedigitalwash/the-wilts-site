@@ -13,11 +13,14 @@ export const dynamic = "force-dynamic";
 export async function GET(request: Request) {
   const secret = process.env.CRON_SECRET;
   if (!secret || request.headers.get("authorization") !== `Bearer ${secret}`) {
-    return new Response("Not found", { status: 404 });
+    return Response.json({ error: "Not found" }, { status: 404 });
   }
-  if (!supabaseConfigured()) return Response.json({ ok: false, reason: "supabase not configured" }, { status: 503 });
+  if (!supabaseConfigured()) return Response.json({ ok: false, error: "Not configured" }, { status: 503 });
 
   const { error } = await supabaseAdmin().from("save_the_date_addresses").select("id").limit(1);
-  if (error) return Response.json({ ok: false }, { status: 503 });
+  if (error) {
+    console.error("keep-alive: database query failed", error.message);
+    return Response.json({ ok: false, error: "Database unavailable" }, { status: 503 });
+  }
   return Response.json({ ok: true, at: new Date().toISOString() });
 }

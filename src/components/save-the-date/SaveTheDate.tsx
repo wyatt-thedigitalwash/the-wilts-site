@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import {
   useCallback,
   useEffect,
@@ -13,6 +12,7 @@ import {
 import AddressForm from "./AddressForm";
 import Envelope from "./Envelope";
 import StdCard, { CARD_RATIO } from "./StdCard";
+import StdThankYou from "./StdThankYou";
 
 type Stage = "sealed" | "opening" | "card" | "form" | "done";
 
@@ -31,6 +31,9 @@ type Stage = "sealed" | "opening" | "card" | "form" | "done";
 const STEPS = [0, 140, 360, 1060, 1260, 1620] as const;
 
 type Geo = { vw: number; vh: number; phone: boolean };
+
+/** How long the sent form takes to fade away. */
+const FORM_EXIT_MS = 380;
 
 function measure(): Geo {
   return {
@@ -52,6 +55,8 @@ export default function SaveTheDate({
   const [step, setStep] = useState(0);
   const [geo, setGeo] = useState<Geo | null>(null);
   const [first, setFirst] = useState("");
+  /** The form is fading out, just before the thank you comes in. */
+  const [leaving, setLeaving] = useState(false);
   const headingRef = useRef<HTMLHeadingElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
 
@@ -84,10 +89,22 @@ export default function SaveTheDate({
       panelRef.current?.focus({ preventScroll: true });
   }, [stage]);
 
+  // Sent: the form fades and lifts away, then the thank you rises in a piece
+  // at a time (see StdThankYou), instead of swapping in a single frame.
   const onSaved = useCallback((name: string) => {
     setFirst(name);
-    setStage("done");
-    window.scrollTo({ top: 0 });
+    const reduce = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+    setLeaving(true);
+    window.setTimeout(
+      () => {
+        window.scrollTo({ top: 0 });
+        setStage("done");
+        setLeaving(false);
+      },
+      reduce ? 0 : FORM_EXIT_MS,
+    );
   }, []);
 
   if (!geo) return <div className="min-h-svh" />;
@@ -240,34 +257,24 @@ export default function SaveTheDate({
           <div
             ref={panelRef}
             tabIndex={-1}
-            className={`relative m-auto w-full ${stage === "form" ? "max-w-2xl" : "max-w-xl"} outline-none motion-safe:animate-[std-rise_600ms_cubic-bezier(.2,.7,.2,1)]`}
+            className={`relative m-auto w-full ${stage === "form" ? "max-w-2xl" : "max-w-xl"} outline-none`}
           >
             {stage === "form" ? (
-              enabled ? (
-                <AddressForm onSaved={onSaved} />
-              ) : (
-                <p className="font-display rounded-sm bg-white px-8 py-12 text-center text-base text-[#1c2118]">
-                  We are not quite ready for addresses. Please check back soon.
-                </p>
-              )
-            ) : (
-              <div>
-                <p className="font-script text-center text-5xl text-[#1f2a22] sm:text-6xl">
-                  Thank you{first ? `, ${first}` : ""}
-                </p>
-                <p className="font-display mt-3 text-center text-xs font-normal uppercase tracking-[0.24em] text-[#1f2a22]/80">
-                  Your invitation will find you
-                </p>
-                <div className="mt-10">{thanks}</div>
-                <p className="mt-10 text-center">
-                  <Link
-                    href="/"
-                    className="font-display inline-flex min-h-11 items-center border-b border-[#1f2a22]/40 text-xs font-normal uppercase tracking-[0.2em] text-[#1f2a22] transition-[opacity,border-color] hover:border-[#1f2a22] hover:opacity-70"
-                  >
-                    Visit our wedding site
-                  </Link>
-                </p>
+              <div
+                className={`transition-[opacity,transform] ease-[cubic-bezier(.4,0,.2,1)] motion-reduce:transition-none motion-safe:animate-[std-rise_600ms_cubic-bezier(.2,.7,.2,1)] ${leaving ? "pointer-events-none -translate-y-3 scale-[.98] opacity-0" : ""}`}
+                style={{ transitionDuration: `${FORM_EXIT_MS}ms` }}
+              >
+                {enabled ? (
+                  <AddressForm onSaved={onSaved} />
+                ) : (
+                  <p className="font-display rounded-sm bg-white px-8 py-12 text-center text-base text-[#1c2118]">
+                    We are not quite ready for addresses. Please check back
+                    soon.
+                  </p>
+                )}
               </div>
+            ) : (
+              <StdThankYou first={first} thanks={thanks} />
             )}
           </div>
         </div>

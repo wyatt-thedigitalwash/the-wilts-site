@@ -1,6 +1,7 @@
 import Image from "next/image";
 
 import Section from "@/components/Section";
+import { PHOTO_MAT } from "@/components/card";
 import { SITE } from "@/lib/constants";
 
 /** For the guest who wants one fact and to leave. */
@@ -28,7 +29,7 @@ const FACTS = [
 export default function Essentials() {
   return (
     <Section id="details" surface="light" label="The essentials">
-      <div className="relative mx-auto w-full max-w-xl">
+      <div className={`relative mx-auto w-full max-w-xl ${PHOTO_MAT}`}>
         <Image
           src="/images/RingShot.jpeg"
           alt="The couple hand in hand, her engagement ring resting against his sleeve"
@@ -36,7 +37,7 @@ export default function Essentials() {
           height={1920}
           sizes="(min-width: 640px) 576px, 100vw"
           quality={85}
-          className="h-auto w-full"
+          className="block h-auto w-full"
         />
 
         {/* Scrim, over the photo only. The blouse and pale denim in this frame
@@ -50,10 +51,10 @@ export default function Essentials() {
           <dl className="w-full space-y-10 text-center text-white [text-shadow:0_2px_18px_rgba(0,0,0,0.6)] sm:space-y-12">
             {FACTS.map((fact) => (
               <div key={fact.label}>
-                <dt className="font-display text-[10px] font-light uppercase tracking-[0.3em] opacity-80">
+                <dt className="font-display text-xs font-normal uppercase tracking-[0.3em] opacity-85">
                   {fact.label}
                 </dt>
-                <dd className="font-display mt-3 text-lg font-light sm:text-xl">
+                <dd className="font-display mt-3 text-lg font-normal sm:text-xl">
                   {fact.href ? (
                     <a
                       href={fact.href}

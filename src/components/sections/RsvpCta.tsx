@@ -16,16 +16,14 @@ export default function RsvpCta() {
   return (
     <Section id="rsvp" surface="dark" label="RSVP" className="text-center">
       <div className="mx-auto max-w-2xl">
-        <span className="font-script block text-5xl opacity-80 sm:text-6xl">
-          Will you
-        </span>
+        <span aria-hidden className="font-script block text-5xl opacity-85 sm:text-6xl">Will you</span>
         <h2 className="font-display -mr-[0.22em] mt-2 text-3xl font-light uppercase tracking-[0.22em] sm:text-4xl">
-          Join Us
+          <span className="sr-only">Will you </span>Join Us
         </h2>
 
         {/* While RSVPs are closed, the ask is for a mailing address so the
             formal invitation reaches everyone. DRAFT copy. */}
-        <p className="font-display mt-10 text-base font-light leading-relaxed opacity-75 sm:text-lg">
+        <p className="font-display mt-10 text-base font-normal leading-relaxed opacity-85 sm:text-lg">
           {RSVP_OPEN
             ? `Please respond by ${SITE.rsvpDeadline}.`
             : "Formal invitations are on their way. Send us your address so yours finds you."}
@@ -33,7 +31,7 @@ export default function RsvpCta() {
 
         <Link
           href={RSVP_OPEN ? "/rsvp" : "/save-the-date"}
-          className="font-display mt-12 inline-block border border-current/40 px-14 py-5 text-[11px] font-light uppercase tracking-[0.3em] btn-outline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
+          className="font-display mt-12 inline-block border border-current/40 px-14 py-5 text-xs font-normal uppercase tracking-[0.3em] btn-outline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
         >
           {RSVP_OPEN ? "RSVP" : "Save the date"}
         </Link>

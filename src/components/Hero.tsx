@@ -75,7 +75,7 @@ export default function Hero() {
         <h1 className="flex flex-col items-start text-5xl leading-none sm:text-6xl lg:text-7xl">
           <span className="font-script -mb-[0.3em] -ml-[0.52em] -rotate-3 text-[0.95em]">
             The
-          </span>
+          </span>{" "}
           {/* -mr cancels the trailing letter-space so the word is not visually
               pulled off center by it. */}
           <span className="font-display -mr-[0.22em] font-light uppercase tracking-[0.22em]">
@@ -87,10 +87,10 @@ export default function Hero() {
       {/* Date and place sit down at the foot of the frame, away from the
           wordmark. */}
       <div className="absolute inset-x-0 bottom-0 z-10 px-6 pb-12 text-center text-white [text-shadow:0_2px_18px_rgba(0,0,0,0.55)] sm:pb-16">
-        <p className="font-display text-xs font-light uppercase tracking-[0.3em] sm:text-sm sm:tracking-[0.35em]">
+        <p className="font-display text-xs font-normal uppercase tracking-[0.3em] sm:text-sm sm:tracking-[0.35em]">
           {SITE.date}
         </p>
-        <p className="font-display mt-3 text-xs font-light uppercase tracking-[0.3em] sm:text-sm sm:tracking-[0.35em]">
+        <p className="font-display mt-3 text-xs font-normal uppercase tracking-[0.3em] sm:text-sm sm:tracking-[0.35em]">
           {SITE.venue}
         </p>
       </div>

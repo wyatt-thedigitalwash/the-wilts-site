@@ -13,11 +13,9 @@ export default function Faq() {
     <Section id="faq" surface="light" label="Questions">
       <div className="mx-auto max-w-3xl">
         <header className="text-center">
-          <span className="font-script block text-4xl opacity-70 sm:text-5xl">
-            Common
-          </span>
+          <span aria-hidden className="font-script block text-4xl opacity-85 sm:text-5xl">Common</span>
           <h2 className="font-display -mr-[0.22em] mt-1 text-3xl font-light uppercase tracking-[0.22em] sm:text-4xl">
-            Questions
+            <span className="sr-only">Common </span>Questions
           </h2>
         </header>
 
@@ -31,10 +29,10 @@ export default function Faq() {
               key={faq.question}
               className="border-t border-current/15 py-9 first:border-t-0 first:pt-0 last:pb-0 sm:py-10"
             >
-              <dt className="font-display text-sm font-light uppercase tracking-[0.2em]">
+              <dt className="font-display text-sm font-normal uppercase tracking-[0.2em]">
                 {faq.question}
               </dt>
-              <dd className="font-display mt-5 text-base font-light leading-relaxed opacity-75 sm:text-lg sm:leading-relaxed">
+              <dd className="font-display mt-5 text-base font-normal leading-relaxed opacity-85 sm:text-lg sm:leading-relaxed">
                 {faq.answer}
               </dd>
             </div>

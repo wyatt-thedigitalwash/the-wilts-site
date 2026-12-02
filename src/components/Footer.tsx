@@ -27,7 +27,7 @@ export default function Footer() {
               <li key={link.href}>
                 <a
                   href={link.href}
-                  className="font-display text-[10px] font-light uppercase tracking-[0.25em] opacity-70 transition-opacity hover:opacity-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
+                  className="font-display text-xs font-normal uppercase tracking-[0.25em] opacity-85 transition-opacity hover:opacity-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
                 >
                   {link.label}
                 </a>
@@ -36,10 +36,10 @@ export default function Footer() {
           </ul>
         </nav>
 
-        <p className="font-display mt-14 text-[10px] font-light uppercase tracking-[0.25em] opacity-50">
+        <p className="font-display mt-14 text-xs font-normal uppercase tracking-[0.25em] opacity-85">
           {SITE.dateLong}
         </p>
-        <p className="font-display mt-2 text-[10px] font-light uppercase tracking-[0.25em] opacity-50">
+        <p className="font-display mt-2 text-xs font-normal uppercase tracking-[0.25em] opacity-85">
           {SITE.venue}, {SITE.city}
         </p>
       </div>

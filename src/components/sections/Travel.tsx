@@ -1,6 +1,7 @@
 import Image from "next/image";
 
 import Section from "@/components/Section";
+import { PHOTO_MAT, WHITE_CARD } from "@/components/card";
 import { HOTELS, SITE, TRAVEL } from "@/lib/constants";
 
 /**
@@ -24,11 +25,9 @@ export default function Travel() {
     <Section id="travel" surface="light" label="Travel">
       <div className="mx-auto flex max-w-xl flex-col gap-12 lg:gap-14">
         <header className="order-2 lg:order-1 lg:text-center">
-          <span className="font-script block text-4xl opacity-70 sm:text-5xl">
-            Getting
-          </span>
+          <span aria-hidden className="font-script block text-4xl opacity-85 sm:text-5xl">Getting</span>
           <h2 className="font-display -mr-[0.22em] mt-1 text-3xl font-light uppercase tracking-[0.22em] sm:text-4xl">
-            There
+            <span className="sr-only">Getting </span>There
           </h2>
         </header>
 
@@ -40,7 +39,7 @@ export default function Travel() {
             height={960}
             sizes="(min-width: 1024px) 576px, (min-width: 640px) 448px, 100vw"
             quality={85}
-            className="h-auto w-full"
+            className={`h-auto w-full ${PHOTO_MAT}`}
           />
 
           <div className="absolute inset-0 flex items-center justify-center">
@@ -51,13 +50,13 @@ export default function Travel() {
               height={960}
               sizes="(min-width: 1024px) 300px, (min-width: 640px) 233px, 52vw"
               quality={85}
-              className="h-auto w-[52%] border-4 border-[var(--c-light)] shadow-2xl sm:border-8"
+              className={`h-auto w-[52%] ${PHOTO_MAT}`}
             />
           </div>
         </div>
 
         <div className="order-3 lg:text-center">
-          <address className="font-display text-lg font-light not-italic leading-relaxed sm:text-xl">
+          <address className="font-display text-lg font-normal not-italic leading-relaxed sm:text-xl">
             {SITE.venue}
             <br />
             {SITE.street}
@@ -69,33 +68,43 @@ export default function Travel() {
             href={TRAVEL.mapHref}
             target="_blank"
             rel="noopener noreferrer"
-            className="font-display mt-8 inline-block border-b border-current/40 pb-1 text-[11px] font-light uppercase tracking-[0.25em] transition-[opacity,border-color] hover:border-current hover:opacity-70"
+            className="font-display mt-8 inline-block border-b border-current/40 pb-1 text-xs font-normal uppercase tracking-[0.25em] transition-[opacity,border-color] hover:border-current hover:opacity-70"
           >
             Open in maps
           </a>
 
-          <h3 className="font-display mt-14 text-[11px] font-normal uppercase tracking-[0.2em] opacity-75">
-            Where to stay
-          </h3>
-          <ul className="mt-6 space-y-6 lg:mx-auto lg:max-w-md">
-            {HOTELS.map((hotel) => (
-              <li key={hotel.href}>
-                <p className="font-display text-lg font-light leading-snug">{hotel.name}</p>
-                <p className="font-display mt-1 text-sm font-normal opacity-75">
-                  {[hotel.area, hotel.detail].filter(Boolean).join(". ")}
-                </p>
-                <a
-                  href={hotel.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="font-display mt-3 inline-block border-b border-current/40 pb-1 text-[11px] font-light uppercase tracking-[0.25em] transition-[opacity,border-color] hover:border-current hover:opacity-70"
-                >
-                  Book a room
-                  <span className="sr-only"> at {hotel.name} (opens in a new tab)</span>
-                </a>
-              </li>
-            ))}
-          </ul>
+          {/* On a white card, like the FAQ and registry, so the toile never
+              runs behind the small print guests need to read. */}
+          <div className={`mx-auto mt-14 max-w-md px-6 py-10 text-center sm:px-10 ${WHITE_CARD}`}>
+            <h3 className="font-display text-xs font-medium uppercase tracking-[0.22em] text-[#1c2118]/85">
+              Where to stay
+            </h3>
+            <ul className="mt-7 divide-y divide-[#1c2118]/15">
+              {HOTELS.map((hotel) => (
+                <li key={hotel.href} className="py-7 first:pt-0 last:pb-0">
+                  <p className="font-display text-lg font-medium leading-snug sm:text-xl">{hotel.name}</p>
+                  {hotel.area && (
+                    <p className="font-display mt-1.5 text-base font-normal text-[#1c2118]/90">{hotel.area}</p>
+                  )}
+                  {/* One fact per line ("block, price" splits), so nothing wraps mid-phrase on a phone. */}
+                  {hotel.detail.split(", ").map((line) => (
+                    <p key={line} className="font-display mt-0.5 text-base font-normal text-[#1c2118]/90">
+                      {line}
+                    </p>
+                  ))}
+                  <a
+                    href={hotel.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-display mt-4 inline-block border-b border-current/50 pb-1 text-xs font-medium uppercase tracking-[0.2em] transition-[opacity,border-color] hover:border-current hover:opacity-70"
+                  >
+                    Book a room
+                    <span className="sr-only"> at {hotel.name} (opens in a new tab)</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </div>
     </Section>

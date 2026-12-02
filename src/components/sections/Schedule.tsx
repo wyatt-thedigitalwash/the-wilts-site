@@ -1,6 +1,7 @@
 import Image from "next/image";
 
 import Section from "@/components/Section";
+import { PHOTO_MAT } from "@/components/card";
 import { SCHEDULE } from "@/lib/constants";
 
 /**
@@ -22,11 +23,9 @@ export default function Schedule() {
     <Section id="schedule" surface="light" label="Schedule">
       <div className="mx-auto max-w-5xl">
         <header className="text-center">
-          <span className="font-script block text-4xl opacity-70 sm:text-5xl">
-            The
-          </span>
+          <span aria-hidden className="font-script block text-4xl opacity-85 sm:text-5xl">The</span>
           <h2 className="font-display -mr-[0.22em] mt-1 text-3xl font-light uppercase tracking-[0.22em] sm:text-4xl">
-            Evening
+            <span className="sr-only">The </span>Evening
           </h2>
         </header>
 
@@ -43,24 +42,20 @@ export default function Schedule() {
                 height={event.image.height}
                 sizes="(min-width: 640px) 384px, 85vw"
                 quality={85}
-                className={`h-auto w-[85vw] max-w-none sm:mx-auto sm:w-full sm:max-w-sm ${
-                  i % 2 === 1
-                    ? "-mr-6 ml-auto sm:order-2"
-                    : "-ml-6"
-                }`}
+                className={`h-auto w-[88%] sm:mx-auto sm:w-full sm:max-w-sm ${PHOTO_MAT} ${i % 2 === 1 ? "ml-auto sm:order-2" : ""}`}
               />
 
               <div className={i % 2 === 1 ? "text-right sm:order-1" : ""}>
                 <p className="font-display text-4xl font-light sm:text-5xl">
                   {event.time}
-                  <span className="ml-1 text-lg opacity-60 sm:text-xl">
+                  <span className="ml-1 text-xl opacity-85 sm:text-2xl">
                     {event.meridiem}
                   </span>
                 </p>
-                <h3 className="font-display mt-5 text-sm font-light uppercase tracking-[0.28em]">
+                <h3 className="font-display mt-5 text-base font-normal uppercase tracking-[0.24em] sm:text-lg">
                   {event.title}
                 </h3>
-                <p className="font-display mt-4 text-base font-light opacity-70">
+                <p className="font-display mt-3 text-lg font-normal opacity-85 sm:text-xl">
                   {event.detail}
                 </p>
               </div>

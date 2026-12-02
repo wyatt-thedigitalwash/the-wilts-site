@@ -12,7 +12,7 @@ export default function Opening() {
       <div className="mx-auto max-w-2xl text-center">
         <span
           aria-hidden="true"
-          className="font-script block text-4xl opacity-70 sm:text-5xl"
+          className="font-script block text-4xl opacity-85 sm:text-5xl"
         >
           Welcome
         </span>
@@ -20,7 +20,7 @@ export default function Opening() {
         {OPENING_WORDS.map((line) => (
           <p
             key={line}
-            className="font-display mt-8 text-lg font-light leading-relaxed sm:text-xl sm:leading-relaxed"
+            className="font-display mt-8 text-lg font-normal leading-relaxed sm:text-xl sm:leading-relaxed"
           >
             {line}
           </p>

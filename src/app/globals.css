@@ -325,3 +325,22 @@ html:has(dialog[open]:modal) {
     transform: translateY(0);
   }
 }
+
+/* A photograph laid on the linen like a print: a cotton paper mat (white over
+   the linen weave, faintly) whose edge is tinted, not outlined, by a soft sage
+   line, with a soft shadow under it. The photo itself is never tinted. */
+@utility photo-mat {
+  box-sizing: border-box;
+  border: 10px solid transparent;
+  background:
+    linear-gradient(rgb(255 255 255 / 0.62), rgb(255 255 255 / 0.62)),
+    url(/images/backdrop/linen.webp) 0 0 / 180px,
+    #fbf9f3;
+  background-origin: border-box;
+  box-shadow:
+    0 0 0 1px rgb(170 172 151 / 0.38),
+    0 22px 44px -20px rgb(20 24 18 / 0.42);
+  @media (width >= 40rem) {
+    border-width: 14px;
+  }
+}

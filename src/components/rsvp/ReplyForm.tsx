@@ -39,12 +39,19 @@ export default function ReplyForm({ token, guests, plusOneAllowed, previous }: P
   return (
     <form action={action} className="space-y-12">
       <input type="hidden" name="token" value={token} />
+      {/* Honeypot, hidden from people and assistive tech. */}
+      <div aria-hidden="true" className="absolute -left-[9999px] h-px w-px overflow-hidden">
+        <label>
+          Website
+          <input name="website" tabIndex={-1} autoComplete="off" />
+        </label>
+      </div>
 
       {guests.map((g) => {
         const prev = previous?.guests.find((r) => r.guestId === g.id);
         return (
           <fieldset key={g.id} className="space-y-5">
-            <legend className="font-display text-lg font-light uppercase tracking-[0.16em] sm:text-xl">
+            <legend className="font-display text-lg font-normal uppercase tracking-[0.16em] sm:text-xl">
               {g.first} {g.last}
             </legend>
             <div className="mt-4 grid grid-cols-2 gap-3">
@@ -83,7 +90,7 @@ export default function ReplyForm({ token, guests, plusOneAllowed, previous }: P
 
       {plusOneAllowed && anyoneComing && (
         <fieldset className="space-y-5">
-          <legend className="font-display text-lg font-light uppercase tracking-[0.16em] sm:text-xl">
+          <legend className="font-display text-lg font-normal uppercase tracking-[0.16em] sm:text-xl">
             A guest
           </legend>
           <label className="font-display mt-4 flex cursor-pointer items-center gap-3 text-base font-normal">

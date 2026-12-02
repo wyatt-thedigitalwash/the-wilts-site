@@ -6,3 +6,6 @@
  */
 export const WHITE_CARD =
   "border border-[var(--c-toile)] bg-white outline outline-1 -outline-offset-8 outline-[var(--c-toile)]/60";
+
+/** A photograph laid on the linen like a print. See `photo-mat` in globals.css. */
+export const PHOTO_MAT = "photo-mat";

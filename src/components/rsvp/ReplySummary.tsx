@@ -25,14 +25,14 @@ export default function ReplySummary({
 
   return (
     <div className="text-center">
-      <span className="font-script block text-4xl opacity-80 sm:text-5xl">
+      <span className="font-script block text-4xl opacity-85 sm:text-5xl">
         {justSent ? "Thank you" : "Your reply"}
       </span>
       {/* DRAFT copy, written for the couple. Needs their approval. */}
-      <h2 className="font-display mt-3 text-lg font-light uppercase tracking-[0.18em] sm:text-xl">
+      <h2 className="font-display mt-3 text-lg font-normal uppercase tracking-[0.18em] sm:text-xl">
         {coming ? "See you October 1st" : "We will miss you"}
       </h2>
-      <p className="font-display mx-auto mt-5 max-w-sm text-sm font-normal leading-relaxed opacity-80 sm:text-base">
+      <p className="font-display mx-auto mt-5 max-w-sm text-sm font-normal leading-relaxed opacity-85 sm:text-base">
         {coming
           ? "We cannot wait to celebrate with you at The Darby House."
           : "Thank you for letting us know. You will be with us in spirit."}
@@ -42,7 +42,7 @@ export default function ReplySummary({
         {reply.guests.map((g) => (
           <li key={g.guestId} className="font-display flex items-baseline justify-between gap-4 py-4">
             <span className="text-base font-normal">{nameOf(g.guestId)}</span>
-            <span className="text-sm font-normal opacity-75">
+            <span className="text-sm font-normal opacity-85">
               {g.attending ? "Attending" : "Not attending"}
               {g.dietary ? `, ${g.dietary}` : ""}
             </span>
@@ -51,7 +51,7 @@ export default function ReplySummary({
         {reply.plusOne && (
           <li className="font-display flex items-baseline justify-between gap-4 py-4">
             <span className="text-base font-normal">{reply.plusOne.name}</span>
-            <span className="text-sm font-normal opacity-75">
+            <span className="text-sm font-normal opacity-85">
               Guest{reply.plusOne.dietary ? `, ${reply.plusOne.dietary}` : ""}
             </span>
           </li>
@@ -59,7 +59,7 @@ export default function ReplySummary({
       </ul>
 
       {reply.song && (
-        <p className="font-display mt-8 text-sm font-normal opacity-80">
+        <p className="font-display mt-8 text-sm font-normal opacity-85">
           <span className={LABEL}>Song request</span>
           <span className="mt-1 block">{reply.song}</span>
         </p>
@@ -73,7 +73,7 @@ export default function ReplySummary({
           Change our reply
         </Link>
       ) : (
-        <p className="font-display mt-10 text-sm font-normal opacity-75">
+        <p className="font-display mt-10 text-sm font-normal opacity-85">
           Replies closed on September 1st. To change anything, reach out to Olivia or Tucker.
         </p>
       )}

@@ -27,7 +27,10 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
   const { tab, q = "" } = await searchParams;
   const rsvpTab = tab === "rsvps";
   // A paused or unreachable database gets a plain explanation, not the error page.
-  const loaded = await Promise.all([listAddresses(), listRsvps()]).catch(() => null);
+  const loaded = await Promise.all([listAddresses(), listRsvps()]).catch((error) => {
+    console.error("dashboard: could not load data", error instanceof Error ? error.message : error);
+    return null;
+  });
   const [addresses, rsvps] = loaded ?? [[], []];
   const households = addresses.filter((a) => !a.superseded).length;
 

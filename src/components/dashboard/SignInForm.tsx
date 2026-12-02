@@ -17,7 +17,7 @@ export default function SignInForm() {
   const [state, action, pending] = useActionState<SignInState, FormData>(signIn, {});
 
   return (
-    <form action={action} className={`w-full max-w-sm px-7 py-9 text-center ${WHITE_CARD}`}>
+    <form action={action} className={`relative w-full max-w-sm px-7 py-9 text-center ${WHITE_CARD}`}>
       <h1 className="font-script text-4xl text-[#1c2118]/85">Olivia &amp; Tucker</h1>
       <p className="font-display mt-1 text-[11px] font-normal uppercase tracking-[0.24em] text-[#1c2118]/65">Your wedding dashboard</p>
 
@@ -42,6 +42,14 @@ export default function SignInForm() {
           <label htmlFor="password" className={LABEL}>Password</label>
           <input id="password" name="password" type="password" autoComplete="current-password" required className={INPUT} />
         </div>
+      </div>
+
+      {/* Honeypot, hidden from people and assistive tech. */}
+      <div aria-hidden="true" className="absolute -left-[9999px] h-px w-px overflow-hidden">
+        <label>
+          Website
+          <input name="website" tabIndex={-1} autoComplete="off" />
+        </label>
       </div>
 
       <p aria-live="polite" className="font-display text-sm font-normal text-[#8a2d1f] not-empty:mt-4">

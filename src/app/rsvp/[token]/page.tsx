@@ -42,7 +42,8 @@ export default async function HouseholdRsvpPage({ params, searchParams }: Props)
     try {
       party = await findPartyByToken(token);
       if (party) reply = await latestReply(party.token);
-    } catch {
+    } catch (error) {
+      console.error("rsvp page: could not load household", error instanceof Error ? error.message : error);
       unreachable = true;
     }
   }

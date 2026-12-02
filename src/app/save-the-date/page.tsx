@@ -3,12 +3,16 @@ import type { Metadata } from "next";
 import SaveTheDate from "@/components/save-the-date/SaveTheDate";
 import StdThanks from "@/components/save-the-date/StdThanks";
 import { collectionEnabled } from "@/lib/save-the-date/store";
+import { breadcrumbs, pageMeta, SAVE_THE_DATE_IMAGE } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
 
-export const metadata: Metadata = {
-  title: "Save the Date | Olivia and Tucker",
+export const metadata: Metadata = pageMeta({
+  title: "Save the Date | The Wilts, Galloway, Ohio",
   description:
-    "Olivia and Tucker are getting married October 1st, 2027 at The Darby House. Open your save the date and send us your address for the invitation.",
-};
+    "Open your save the date from Olivia and Tucker, marrying Friday, October 1st, 2027 at The Darby House in Galloway, Ohio, and send us your mailing address.",
+  path: "/save-the-date",
+  image: SAVE_THE_DATE_IMAGE,
+});
 
 /**
  * The save the date, reached from the QR code on the printed card (/std
@@ -18,6 +22,7 @@ export const metadata: Metadata = {
 export default function SaveTheDatePage() {
   return (
     <main data-immersive data-wash className="relative min-h-svh flex-1 overflow-x-clip">
+      <JsonLd data={breadcrumbs("Save the Date", "/save-the-date")} />
       <SaveTheDate thanks={<StdThanks />} enabled={collectionEnabled()} />
     </main>
   );

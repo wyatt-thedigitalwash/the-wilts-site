@@ -84,7 +84,8 @@ async function check(formData: FormData): Promise<AddressState> {
   let saved: Awaited<ReturnType<typeof saveAddress>>;
   try {
     saved = await saveAddress(a, hashIp(ip));
-  } catch {
+  } catch (error) {
+    console.error("save the date: could not save address", error instanceof Error ? error.message : error);
     // Database unreachable (a paused Supabase project, an outage). The guest
     // keeps what they typed and is asked to try again; a copy goes by email.
     await emailBackup(`Save the date from ${a.first} ${a.last}`, {

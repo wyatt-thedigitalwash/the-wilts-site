@@ -64,7 +64,8 @@ export async function findInvitation(_prev: LookupState, formData: FormData): Pr
       };
     }
     hit = await findPartyByName(first, last);
-  } catch {
+  } catch (error) {
+    console.error("rsvp: lookup failed", error instanceof Error ? error.message : error);
     return { status: "error", message: "We couldn't look that up just now. Please try again in a few minutes." };
   }
   return hit ? { status: "found", firstName: hit.first, token: hit.party.token } : { status: "error", message: notFound };
@@ -81,10 +82,13 @@ const notFound =
  */
 export async function sendReply(_prev: ReplyState, formData: FormData): Promise<ReplyState> {
   if (!RSVP_OPEN) return { status: "error", message: CLOSED };
+  // Honeypot, hidden from people. Bots that fill it are quietly ignored.
+  if (text(formData, "website")) return { status: "idle" };
   let party: Awaited<ReturnType<typeof findPartyByToken>>;
   try {
     party = await findPartyByToken(text(formData, "token"));
-  } catch {
+  } catch (error) {
+    console.error("rsvp: could not load household", error instanceof Error ? error.message : error);
     return { status: "error", message: TRY_AGAIN };
   }
   if (!party) return { status: "error", message: "This link is not valid. Please use the link we texted you." };
@@ -129,7 +133,8 @@ export async function sendReply(_prev: ReplyState, formData: FormData): Promise<
   let saved: Awaited<ReturnType<typeof saveReply>>;
   try {
     saved = await saveReply(party.token, reply, await clientIpHash());
-  } catch {
+  } catch (error) {
+    console.error("rsvp: could not save reply", error instanceof Error ? error.message : error);
     // Database unreachable: ask them to try again, and email a copy.
     const names = new Map(party.guests.map((g) => [g.id, `${g.first} ${g.last}`]));
     await emailBackup(`RSVP from ${party.name}`, {

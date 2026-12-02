@@ -6,13 +6,17 @@ import LookupForm from "@/components/rsvp/LookupForm";
 import RsvpClosedNote from "@/components/rsvp/RsvpClosedNote";
 import RsvpHeading from "@/components/rsvp/RsvpHeading";
 import { CARD } from "@/components/rsvp/styles";
-import { RSVP_OPEN, SITE } from "@/lib/constants";
+import { RSVP_OPEN } from "@/lib/constants";
 import { repliesEnabled } from "@/lib/rsvp/store";
+import { breadcrumbs, pageMeta } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
 
-export const metadata: Metadata = {
-  title: "RSVP | The Wilts",
-  description: `Respond to Olivia and Tucker's wedding by ${SITE.rsvpDeadline}.`,
-};
+export const metadata: Metadata = pageMeta({
+  title: "RSVP | The Wilts, Galloway, Ohio",
+  description:
+    "RSVP for Olivia and Tucker's wedding on Friday, October 1st, 2027 at The Darby House in Galloway, Ohio. Replies open when the formal invitations go out.",
+  path: "/rsvp",
+});
 
 /**
  * The RSVP front door. Most guests arrive straight at /rsvp/[token] from the
@@ -22,6 +26,7 @@ export const metadata: Metadata = {
 export default function RsvpPage() {
   return (
     <main data-wash className="flex flex-1 flex-col">
+      <JsonLd data={breadcrumbs("RSVP", "/rsvp")} />
       <Section surface="light" label="RSVP" className="pt-32 sm:pt-40">
         <RsvpHeading />
         <div className={`relative mx-auto mt-12 max-w-xl sm:mt-14 ${CARD}`}>

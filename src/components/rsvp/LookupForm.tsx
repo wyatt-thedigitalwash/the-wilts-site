@@ -27,8 +27,8 @@ export default function LookupForm() {
   if (state.status === "found") {
     return (
       <p aria-live="polite" className="text-center">
-        <span className="font-script block text-4xl opacity-80">Found you,</span>
-        <span className="font-display mt-2 block text-xl font-light uppercase tracking-[0.18em]">
+        <span className="font-script block text-4xl opacity-85">Found you,</span>
+        <span className="font-display mt-2 block text-xl font-normal uppercase tracking-[0.18em]">
           {state.firstName}
         </span>
       </p>
@@ -37,7 +37,7 @@ export default function LookupForm() {
 
   return (
     <form action={action} className="space-y-8">
-      <p className="font-display text-center text-sm font-normal leading-relaxed opacity-80 sm:text-base">
+      <p className="font-display text-center text-sm font-normal leading-relaxed opacity-85 sm:text-base">
         Lost the link we texted you? Enter your name as it appears on your
         invitation and we will find your reply card.
       </p>

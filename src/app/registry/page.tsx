@@ -4,12 +4,15 @@ import { WHITE_CARD } from "@/components/card";
 import CardSprays, { type Spray } from "@/components/CardSprays";
 import Section from "@/components/Section";
 import { REGISTRIES } from "@/lib/constants";
+import { breadcrumbs, pageMeta } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
 
-export const metadata: Metadata = {
-  title: "Registry | The Wilts",
+export const metadata: Metadata = pageMeta({
+  title: "Registry | The Wilts, Galloway, Ohio",
   description:
-    "Olivia and Tucker's wedding registries at Crate & Barrel and Amazon, including their honeymoon fund.",
-};
+    "Olivia and Tucker are registered at Crate and Barrel and at Amazon for their wedding on Friday, October 1st, 2027 at The Darby House in Galloway, Ohio.",
+  path: "/registry",
+});
 
 /** Two sprays framing the pair of cards: a rose top left of the first,
     leaves bottom right of the last. */
@@ -18,14 +21,15 @@ const SPRAYS: { tl?: Spray; br?: Spray }[] = [{ tl: "rose-bloom" }, { br: "rose-
 export default function RegistryPage() {
   return (
     <main data-wash className="flex flex-1 flex-col">
+      <JsonLd data={breadcrumbs("Registry", "/registry")} />
       <Section surface="light" label="Registry" className="pt-32 sm:pt-40">
         <div className="mx-auto max-w-3xl text-center">
-          <span className="font-script block text-3xl opacity-70 sm:text-4xl">Our</span>
+          <span aria-hidden className="font-script block text-3xl opacity-85 sm:text-4xl">Our</span>
           <h1 className="font-display -mr-[0.22em] mt-1 text-2xl font-light uppercase tracking-[0.22em] sm:text-3xl">
-            Registry
+            <span className="sr-only">Our </span>Registry
           </h1>
           {/* DRAFT copy, written for the couple. Needs their approval. */}
-          <p className="font-display mx-auto mt-6 max-w-xl text-sm font-light leading-relaxed opacity-75 sm:text-base sm:leading-relaxed">
+          <p className="font-display mx-auto mt-6 max-w-xl text-sm font-normal leading-relaxed opacity-85 sm:text-base sm:leading-relaxed">
             Having you there is the gift. If you would like to give something
             more, we are registered at two stores.
           </p>
@@ -44,7 +48,7 @@ export default function RegistryPage() {
               <h2 className="font-display text-xl font-light uppercase tracking-[0.15em] sm:text-2xl">
                 {registry.name}
               </h2>
-              <p className="font-display mt-5 max-w-xs flex-1 text-sm font-normal leading-relaxed opacity-80 sm:text-base sm:leading-relaxed">
+              <p className="font-display mt-5 max-w-xs flex-1 text-sm font-normal leading-relaxed opacity-85 sm:text-base sm:leading-relaxed">
                 {registry.blurb}
               </p>
               <a

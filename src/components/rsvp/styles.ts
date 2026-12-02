@@ -6,7 +6,7 @@ import { WHITE_CARD } from "../card";
     same treatment as the registry cards. */
 export const CARD = `${WHITE_CARD} px-6 py-10 sm:px-12 sm:py-14`;
 
-export const LABEL = "font-display block text-[11px] font-normal uppercase tracking-[0.16em] opacity-75";
+export const LABEL = "font-display block text-[11px] font-normal uppercase tracking-[0.16em] opacity-85";
 
 export const INPUT =
   "font-display mt-1 w-full border-b border-current/40 bg-transparent py-2 text-base font-normal outline-none transition-colors focus:border-current";

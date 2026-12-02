@@ -7,7 +7,7 @@
 - Venue: The Darby House
 - Address: 801 Darby Creek Dr, Galloway, OH 43119
 - RSVP Deadline: September 1st, 2027
-- Website URL: TBD
+- Website URL: https://www.thewilts.com (thewilts.com 308s to www in Vercel; www is canonical)
 - Contact for guest questions: TBD
 
 ## Positioning
@@ -50,9 +50,10 @@ be reordered without anything else changing.
 | 4  | Schedule            | light   |
 | 5  | Wedding party       | light   |
 | 6  | Travel              | light   |
-| 7  | FAQ                 | light   |
-| 8  | RSVP call to action | dark    |
-| 9  | Footer              | dark    |
+| 7  | Registry (short)    | light   |
+| 8  | FAQ                 | light   |
+| 9  | RSVP call to action | dark    |
+| 10 | Footer              | dark    |
 
 Rules:
 - Photographs are NEVER tinted or overlaid to match a surface. They stay true.
@@ -451,3 +452,69 @@ Everything pressable shows it on hover (pointer devices only):
 - Text links and nav: fade to 70%, underlines go full strength.
 - The sealed envelope on desktop lifts slightly (on an inner layer, so the hover never flickers).
 - Every enabled button gets the pointer cursor (Tailwind v4 resets it to the arrow); disabled ones show not-allowed.
+
+## Pre-launch audits
+
+### 1. Branding assets (done 2026-12-02)
+- `public/favicon.ico` (16, 32, 48): the script W from the crest, cream on
+  Thyme, rounded. The full crest is unreadable at tab size.
+- `public/apple-touch-icon.png` (180), `android-chrome-192x192.png`,
+  `android-chrome-512x512.png`: the full crest, cream on Thyme, opaque.
+- `public/og-image.png` (1200x630): cream linen and toile, crest, "Olivia &
+  Tucker", date, venue and city. `public/og-save-the-date.png`: Thyme felt like
+  the envelope, "Save the Date"; used by /save-the-date (the link guests text).
+- `public/site.webmanifest`: theme `#2B2F25` (Thyme), background `#F7F4EF`.
+- The default `src/app/favicon.ico` was removed so it cannot override these.
+- Rendered in Chrome from the site's own fonts and artwork; render script kept
+  in the session scratchpad, not the repo.
+
+### 2. SEO (done 2026-12-02)
+- `src/lib/seo.ts`: SITE_URL, pageMeta() (title, description, canonical,
+  Open Graph, Twitter card, robots) and breadcrumbs(). Root layout sets
+  metadataBase, icons, manifest, default OG and robots index/follow;
+  themeColor is in the `viewport` export (Next 16 moved it there).
+- Titles "[Page] | The Wilts, Galloway, Ohio"; descriptions 149 to 155 chars.
+- Sitemap: /, /save-the-date, /registry, /rsvp, /wedding-party.
+  Not listed: /dashboard (also disallowed in robots), /rsvp/[token], /std.
+- JSON-LD: WebSite on every page, FAQPage on home (from FAQS),
+  BreadcrumbList on inner pages. LocalBusiness and Service do not apply to a
+  wedding. Event was left out on purpose: Google lists Event markup in its
+  public event search, which would advertise a private wedding.
+- Headings: one h1 per page, no skipped levels. The script kickers ("The",
+  "Getting", "Will you"...) are aria-hidden and repeated as sr-only text inside
+  the heading, so headings read in full ("Getting There") with no visual change.
+- The site is indexable. If the couple would rather not be found by name in
+  Google, flip robots to noindex in layout.tsx and robots.ts.
+
+### 4. Security (done 2026-12-02)
+- Headers (next.config.ts): nosniff, DENY, X-XSS-Protection, strict referrer,
+  Permissions-Policy. Verified on responses.
+- 404 and error pages restyled to the site (wash, crest, spaced caps).
+- No secrets in client code; the only env read in src/app is CRON_SECRET in the
+  keep-alive route. NEXT_PUBLIC_ values are the URL and publishable key only.
+- Forms: server-side validation and length limits on all; honeypots on the
+  save the date, RSVP lookup, RSVP reply and dashboard sign in. No form takes
+  an email address. Rate limits are stored in Supabase, not in memory (memory
+  does not hold across Vercel instances): save the date 10/hour, RSVP lookups
+  12/hour, replies 20/hour per visitor; dashboard sign in locks a visitor out
+  for 15 minutes after 10 misses (`dashboard_sign_in_failures`,
+  migration 0002). The audit's 3 per 5 minutes was not used: a household
+  sharing one wifi would trip it.
+- Errors: logged server side with console.error; guests and API callers get
+  generic messages and JSON, never stack traces.
+
+## Readability and photos (2026-12-02)
+- Type rule: Jost Light only at heading size (2xl and up: section titles, the
+  schedule times, the hero wordmark). Everything smaller is Regular, never
+  faded below 85% ink, and labels are 11px minimum (links 12px).
+- Photos on cream sit in a cotton paper mat: `photo-mat` in globals.css
+  (`PHOTO_MAT` in card.ts). White over the linen weave, a soft sage edge at
+  38% and a soft shadow. Chosen over a crisp hairline, a deckled edge and a
+  pressed line (rendered side by side). Used by the schedule, the venue photos
+  and the ring photo behind the essentials. Phone schedule photos no longer
+  bleed off the screen edge; they keep the left and right stagger inside it.
+- Home page has a short Registry section (after Getting There): the same line
+  as /registry and both stores as small white cards linking straight out.
+- Where to stay (home, Getting There) is on a white card like the FAQ and
+  registry, so the toile never sits behind the hotel details. Names in
+  Jost Medium; town, block and price each on their own line.

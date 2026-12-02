@@ -4,7 +4,7 @@ import Link from "next/link";
 export default function RsvpClosedNote() {
   return (
     <div className="text-center">
-      <p className="font-display text-base font-normal leading-relaxed opacity-80">
+      <p className="font-display text-base font-normal leading-relaxed opacity-85">
         RSVPs open with the formal invitations. For now, save the date and send
         us your mailing address so your invitation finds you.
       </p>
