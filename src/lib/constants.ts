@@ -118,7 +118,7 @@ export const WEDDING_PARTY = [
     people: [
       { name: "Brayden Beachler", role: "Best Man" },
       { name: "Ethan Copeland", role: "Groomsman" },
-      { name: "Wyatt Geesman", role: "Groomsman" },
+      { name: "Wyatt Geesaman", role: "Groomsman" },
       { name: "Connor Gowanny", role: "Groomsman" },
       { name: "Owen Baumann", role: "Groomsman" },
       { name: "Henry Wellman", role: "Groomsman" },
@@ -190,7 +190,7 @@ export const HOTELS = [
   {
     name: "Fairfield by Marriott Inn & Suites Columbus Hilliard",
     area: "Hilliard, Ohio",
-    detail: "Wellman-Wilt Wedding block, $189 a night",
+    detail: "Wellman-Wilt Wedding block",
     href: "https://app.marriott.com/resview2?id=1788766116052&key=GRP&app=resvlink",
   },
   {

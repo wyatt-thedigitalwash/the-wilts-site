@@ -285,7 +285,7 @@ Bridesmaids:
 Groomsmen:
 - Brayden Beachler, Best Man
 - Ethan Copeland, Groomsman
-- Wyatt Geesman, Groomsman
+- Wyatt Geesaman, Groomsman
 - Connor Gowanny, Groomsman
 - Owen Baumann, Groomsman
 - Henry Wellman, Groomsman
@@ -316,7 +316,7 @@ and needs no upkeep. The card blurbs are DRAFT copy.
 Hotel blocks (`HOTELS` in `src/lib/constants.ts`), shown on Travel and after
 the save the date:
 - Fairfield by Marriott Inn & Suites Columbus Hilliard, Hilliard, Ohio.
-  "Wellman-Wilt Wedding" block, $189 a night (read from Marriott 2026-12-01).
+  "Wellman-Wilt Wedding" block. Nightly rate intentionally not shown on the site.
 - Hilton, "Wellman-Wilt Wedding" block. THE LINK RETURNED HILTON'S 404 PAGE
   on 2026-12-01 and the hotel name could not be read. Confirm with the couple.
 
@@ -427,8 +427,6 @@ playlist, who has not responded, CSV import and export.
 - Palette has not been contrast-audited. Do this before launch.
 
 ### Spellings to confirm
-- "Hallie Geesaman" vs "Wyatt Geesman" are spelled differently in the source
-  list. Probably the same family, so one is likely a typo.
 - "Connor Gowanny".
 - Tracia Wellman is listed as both Mother of the Bride and Matron of Honor.
   Confirm that is intended and how she wants it shown.
