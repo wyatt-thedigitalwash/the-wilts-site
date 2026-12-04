@@ -9,6 +9,8 @@ import {
   type ReactNode,
 } from "react";
 
+import Link from "next/link";
+
 import AddressForm from "./AddressForm";
 import Envelope from "./Envelope";
 import StdCard, { CARD_RATIO } from "./StdCard";
@@ -114,14 +116,14 @@ export default function SaveTheDate({
   const we = phone ? vw : Math.min(vw * 0.6, 780, (vh - 280) * 1.42);
   const he = phone ? vh : we / 1.42;
   const envY = phone ? vh / 2 : vh * 0.53;
-  // The card once it is out, with room for the button beneath it.
+  // The card once it is out, with room for the two buttons beneath it.
   // Portrait card on a phone; landscape on desktop, like the envelope.
   const ratio = phone ? CARD_RATIO.portrait : CARD_RATIO.landscape;
   const wc = phone
-    ? Math.min(vw * 0.84, (vh - 150) * ratio, 440)
-    : Math.min(vw * 0.62, (vh - 150) * ratio, 820);
+    ? Math.min(vw * 0.84, (vh - 210) * ratio, 440)
+    : Math.min(vw * 0.62, (vh - 210) * ratio, 820);
   const hc = wc / ratio;
-  const cardY = Math.max(hc / 2 + 20, (vh - 100) / 2);
+  const cardY = Math.max(hc / 2 + 20, (vh - 160) / 2);
   // Card poses: tucked in the envelope, lifting a little as the flaps open,
   // then forward to full size once the flaps are out of the way.
   const tucked = Math.min((he * 0.86) / hc, (we * 0.9) / wc);
@@ -237,14 +239,24 @@ export default function SaveTheDate({
           className={`absolute inset-x-0 flex flex-col items-center gap-4 px-6 transition-[opacity,transform] duration-400 ${stage === "card" ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-3 opacity-0"}`}
           style={{ top: cardY + hc / 2 + 22 }}
         >
-          <button
-            type="button"
-            onClick={() => setStage("form")}
-            tabIndex={stage === "card" ? 0 : -1}
-            className="font-display inline-flex min-h-12 items-center justify-center bg-[#1f2a22] px-10 text-xs font-normal uppercase tracking-[0.18em] text-[#efe9d6] shadow-[0_10px_30px_-12px_rgb(0_0_0/0.5)] btn-solid"
-          >
-            Send us your address
-          </button>
+          {/* A grid so both buttons take the wider one's width. */}
+          <div className="grid gap-3">
+            <button
+              type="button"
+              onClick={() => setStage("form")}
+              tabIndex={stage === "card" ? 0 : -1}
+              className="font-display inline-flex min-h-12 items-center justify-center bg-[#1f2a22] px-10 text-xs font-normal uppercase tracking-[0.18em] text-[#efe9d6] shadow-[0_10px_30px_-12px_rgb(0_0_0/0.5)] btn-solid"
+            >
+              Send us your address
+            </button>
+            <Link
+              href="/"
+              tabIndex={stage === "card" ? 0 : -1}
+              className="font-display inline-flex min-h-12 items-center justify-center border border-[#1f2a22]/50 px-10 text-xs font-normal uppercase tracking-[0.18em] text-[#1f2a22] btn-outline"
+            >
+              Visit our website
+            </Link>
+          </div>
         </div>
       </div>
 
@@ -272,6 +284,14 @@ export default function SaveTheDate({
                     soon.
                   </p>
                 )}
+                <p className="mt-8 text-center">
+                  <Link
+                    href="/"
+                    className="font-display inline-flex min-h-11 items-center border-b border-[#1f2a22]/40 text-xs font-normal uppercase tracking-[0.2em] text-[#1f2a22] transition-[opacity,border-color] hover:border-[#1f2a22] hover:opacity-70"
+                  >
+                    Visit our website
+                  </Link>
+                </p>
               </div>
             ) : (
               <StdThankYou first={first} thanks={thanks} />
